@@ -10,7 +10,7 @@ As with most projects, prior to starting to code on a bug fix or feature request
 
 ## Coding conventions
 
-Streamlit's coding conventions and style guide can be found [here](contrib/docs/conventions.md). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code, but some things go beyond what autoformatters can do. So please take a look!
+Streamlit's coding conventions and style guide can be found [here](contrib/docs/conventions.md). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
 
 ## How to build Streamlit
 
