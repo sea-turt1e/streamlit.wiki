@@ -1,1 +1,249 @@
-Welcome to the streamlit wiki!
+Thanks for your interest in helping improve Streamlit! 🎉
+
+**🤓 If you are looking for Streamlit's documentation, go here instead: https://streamlit.io/docs**
+
+This wiki is for people who want to contribute code to Streamlit. There are also other ways to contribute, such as [reporting bugs](https://github.com/streamlit/streamlit/issues/new?assignees=&labels=bug&template=bug_report.md&title=), creating [feature requests](https://github.com/streamlit/streamlit/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=), helping other users [in our forums](https://discuss.streamlit.io), Stack Overflow, etc., or just being an awesome member of the community!
+
+## Before contributing
+
+As with most projects, prior to starting to code on a bug fix or feature request, it's a good idea to create an issue in our issue tracker. For quick fixes, this is just a formality. But for larger work, as well as any work that touches the Streamlit API or UI, this step helps make sure your pull request has the best chances of being accepted.
+
+## Coding conventions
+
+Streamlit's coding conventions and style guide can be found [here](contrib/docs/conventions.md). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
+
+## How to build Streamlit
+
+### 1. Set up your base environment
+
+#### MacOS
+
+```bash
+# Some Apple dev tools (developer.apple.com/downloads)
+$ xcode-select --install
+
+# Install Homebrew
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+# Install Yarn, the Protobuf compiler, and graphviz
+$ brew install yarn protobuf graphviz gawk
+```
+
+#### Ubuntu
+
+To install Yarn, you need to [add the package source](https://yarnpkg.com/en/docs/install#debian-stable). 
+
+```bash
+# Set up the Yarn repo
+$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+
+$ sudo apt-get update
+
+# Install Yarn, PIP, and the ProtoBuf compiler
+$ sudo apt install yarn python-pip protobuf-compiler libgconf-2-4
+# (libgconf is for our e2e tests in Cypress)
+
+$ pip install pipenv
+```
+
+You might need to also install some extra packages. See https://github.com/pyenv/pyenv/wiki/common-build-problems for details.
+
+```bash
+$ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
+libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
+xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
+```
+
+Probably not needed, but in case you want to update your Node installation:
+
+```bash
+curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
+```
+
+### 2. Grab the code
+
+(You probably already know how to do this, but just in case...)
+
+First fork [the repo](https://github.com/streamlit/streamlit) via the UI on Github and then do the following:
+
+```bash
+$ git clone https://github.com/${YOUR_NAME}/streamlit.git
+$ cd streamlit
+$ git remote add remote https://github.com/streamlit/streamlit.git
+$ git checkout develop
+$ git checkout -b ${BRANCH_NAME}
+```
+
+### 3. Create a new Python environment
+
+Create a virtual environment for Streamlit using your favorite tool (`virtualenv`, `pipenv`, etc) and activate it. Here's how we do it with `pipenv`:
+
+```bash
+$ cd lib
+$ pipenv --three
+```
+
+Note that, with `pipenv` this process should be done from within the lib/ directory, which is where the project's `Pipfile` lives.
+
+
+```bash
+$ pipenv shell
+```
+
+## How to develop Streamlit
+
+The basic developer workflow is that you run a React development server on port 3000 in one terminal and run Streamlit CLI commands in another terminal.
+
+So that's:
+
+### 1. One-time setup
+
+```bash
+$ make all-devel
+```
+
+What `all-devel` does behind the scenes:
+1. `make init` to install Streamlit's Python and Javascript dependencies,
+   and compile our Protobufs
+2. `make install` to build and install Streamlit into your Python environment.
+3. `make develop` to make it so you can edit the Python source files inside
+   `lib/streamlit/` and not have to reinstall the Python package with `make
+   install` every time.
+
+(There's also a `make all`, which does a `make all-devel` plus a `make build` — which builds our static assets for when we want to ship the library to users. But this takes a long time and can be avoided for most development.)
+
+### 2. Start the dev server
+
+From a new terminal, run:
+
+```bash
+$ cd frontend
+$ yarn start
+```
+
+Note that this server listens on port `3000` rather than `8501` (i.e. Streamlit's
+production port). Normally you don't have to worry about this, but it may
+matter when you're developing certain features.
+
+### 3. Run Streamlit
+
+Open another terminal, start your Python environment and run Streamlit.
+
+If you're using `pipenv`, that's:
+
+```bash
+$ cd lib
+$ pipenv shell
+$ cd ..
+
+# Now run any Streamlit command you want, such as:
+$ streamlit hello
+```
+
+### 4. What to do when you modify some code
+#### When you modify JS, or CSS code...
+
+Since we use that awesome dev server above, when you change any JS/CSS code everything should automatically _just work_ without the need to restart any of the servers.
+
+#### When you modify Python code...
+
+When you modify Python code, you should kill the old Streamlit server, if any (<key>ctrl-c</key> on the terminal) and then restart it.
+
+#### When you update protobufs...
+
+If you ever modify our protobufs, you'll need to run the command below to compile
+the protos into libraries that can be used in Python and JS:
+
+```bash
+$ make protobuf
+```
+
+#### When Javascript or Python dependencies change...
+
+```bash
+make init
+```
+
+### 5. Running tests
+
+You should always write unit tests and end-to-end tests!
+
+#### Python unit tests
+
+* Run all with:
+
+  ```bash
+  $ make pytest
+  ```
+
+* Run a specific test file with:
+  ```bash
+  $ pytest lib/streamlit/tests/the_test_name.py
+  ```
+
+#### JS unit tests
+
+* Run all with:
+  ```bash
+  $ make jstests
+  ```
+
+* Run specific tests:
+  TODO: Add instructions here.
+
+#### End-to-end tests
+
+* Run all with:
+  ```bash
+  $ ./scripts/run_e2e_tests.sh
+  ```
+  (You also need to have a dev server running)
+
+* Run specific tests:
+  TODO: Add instructions here.
+
+* Run tests in local Docker container, for screenshot comparisons:
+  TODO: Add instructions here.
+
+
+#### Python 2
+
+For the time being, Streamlit support Python 3 *and* 2. So don't forget to make sure everything works on the latter:
+```
+cd lib
+pipenv --two
+pipenv shell
+cd ..
+make all-devel
+```
+...and then rerun all tests.
+
+#### CircleCI
+
+If you modified the Pipenv file in your PR, you also need to update the PipEnv files so the changes take effect in CircleCI too. Steps:
+
+1. Create an environment with Python 2.7.16
+2. Run `make pipenv-lock`
+3. Make sure a file called `lib/Pipfile.locks/python-2.7.16` got updated
+4. Repeat 1-3 but with Python 3.7.4 instead
+(The Python versions you should do this for are the ones we use in CircleCI. You can find them at `.circleci/config.yml`)
+
+## Troubleshooting
+
+* On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
+
+  ```bash
+  $ xcode-select --install
+  $ sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
+  ```
+  - (See https://github.com/pyenv/pyenv/issues/1219 for more info)
+
+* Unable to run unittests (pytest not installed)
+
+  Ensure the Pipfile's dev packages are installed
+
+  ```bash
+  $ cd lib
+  $ pipenv install --dev
+  ```
