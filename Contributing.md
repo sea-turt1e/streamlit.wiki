@@ -207,7 +207,7 @@ You should always write unit tests and end-to-end tests!
   TODO: Add instructions here.
 
 
-#### Always test your changes in Python 2 too!
+#### Python 2
 
 For the time being, Streamlit support Python 3 *and* 2. So don't forget to make sure everything works on the latter:
 ```
@@ -219,7 +219,7 @@ make all-devel
 ```
 ...and then rerun all tests.
 
-#### CircleCI info
+#### CircleCI
 
 If you modified the Pipenv file in your PR, you also need to update the PipEnv files so the changes take effect in CircleCI too. Steps:
 
