@@ -1,6 +1,67 @@
 Streamlit uses code autoformatters on presubmit. So most of the style-related work is automatically done for you. For everything else, there's this page.
 
 ## Every language
+
+### Highest priority
+- **Write tests!**
+- **After tests, the most important thing is _readability_!** This means:
+  - Name functions and variables in such a way that you don't need comments to explain the code. Example:
+    ```typescript
+    # Bad:
+    // If going back to 0, set transition to none.
+    // If the time between the previous update and this one was < 50ms, set transition to none.
+    const status =
+      value < this.lastValue || time - this.lastTime < 50 ? "reset" : "animate"
+
+    # Good:
+    const isMovingBackwards = value < this.lastValue
+    const isMovingSuperFast = time - this.lastTime < FAST_UPDATE_MS
+    const className = isMovingBackwards || isMovingSuperFast ?
+        "without-transition" : "with-transition"
+    ```
+  - When a function or `if`/`for`/`while`/`try`/`etc` block is getting large, factor out parts of the code into sub-functions with nice names. Example:
+    ```python
+    # Bad:
+    def run(script_path, command_line, args):
+        # Fix sys path:
+        sys.path.insert(0, os.path.dirname(script_path))
+
+        # Fix matplotlib crash:
+        if sys.platform == "darwin" and config.get_option("runner.fixMatplotlib"):
+            try:
+                import matplotlib
+
+                matplotlib.use("Agg")
+            except ImportError:
+                pass
+
+        # Fix sys argv:
+        sys.argv = [script_path] + list(args)
+
+        # Set up signal handler:
+        def signal_handler(signal_number, stack_frame):
+            # The server will shut down its threads and stop the ioloop
+            Server.get_current().stop()
+
+        signal.signal(signal.SIGTERM, signal_handler)
+        signal.signal(signal.SIGINT, signal_handler)
+        if sys.platform == "win32":
+            signal.signal(signal.SIGBREAK, signal_handler)
+        else:
+            signal.signal(signal.SIGQUIT, signal_handler)
+
+    # Good:
+    def run(script_path, command_line, args):
+        _fix_sys_path(script_path)
+        _fix_matplotlib_crash()
+        _fix_sys_argv(script_path, args)
+        _set_up_signal_handler()
+    ```
+- **Avoid inheritance (prefer composition)**
+- **Avoid methods (prefer non-class functions, or static).** Only use methods if `this` or `self` is needed. And even then, if all you need is to read a couple of values from `this`, prefer passing them as parameters to a non-class function: `foo(this.value1, this.value2)`. This makes it clear that `foo()` does not mutate `this`.
+- **Ask before introducing new dependencies!**
+
+### Normal priority
 - Set up your editor to use our `.editorconfig file` (see [editorconfig.org](http://editorconfig.org))
 - You must include the Streamlit license header in all files. The easiest what to do that when creating a new file is to call `make headers`.
 - Never leave commented-out code in the codebase.
