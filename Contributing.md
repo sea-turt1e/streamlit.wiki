@@ -10,9 +10,9 @@ This wiki is for people who want to contribute code to Streamlit. There are also
 
 This helps make sure (1) two people aren't working on the same thing, (2) this is something Streamlit's maintainers believe should be implemented/fixed, (3) any API, UI, or deeper architectural changes that need to be implemented have been fully thought through by Streamlit's maintainers.
 
-## Coding conventions
+## Style Guide
 
-Streamlit's coding conventions and style guide can be found [here](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
+Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
 
 ## How to build Streamlit
 
