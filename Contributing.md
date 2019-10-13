@@ -6,7 +6,9 @@ This wiki is for people who want to contribute code to Streamlit. There are also
 
 ## Before contributing
 
-As with most projects, prior to starting to code on a bug fix or feature request, it's a good idea to create an issue in our issue tracker. For quick fixes, this is just a formality. But for larger work, as well as any work that touches the Streamlit API or UI, this step helps make sure your pull request has the best chances of being accepted.
+**As with most projects, prior to starting to code on a bug fix or feature request, please post in the issue saying you want to volunteer, and then wait for a positive response.** And if there is no issue for it yet, create it first.
+
+This helps make sure (1) two people aren't working on the same thing, (2) this is something Streamlit's maintainers believe should be implemented/fixed, (3) any API, UI, or deeper architectural changes that need to be implemented have been fully thought through by Streamlit's maintainers.
 
 ## Coding conventions
 
