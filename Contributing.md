@@ -188,7 +188,7 @@ You should always write unit tests and end-to-end tests!
 
 * Run all with:
   ```bash
-  $ make jstests
+  $ make jstest
   ```
 
 * Run specific tests:
