@@ -33,16 +33,24 @@ $ brew install yarn protobuf graphviz gawk
 
 #### Ubuntu
 
-To install Yarn, you need to [add the package source](https://yarnpkg.com/en/docs/install#debian-stable). 
-
 ```bash
+
 # Set up the Yarn repo
 $ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 $ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 
 $ sudo apt-get update
 
-# Install Yarn, PIP, and the ProtoBuf compiler
+# Install Pyenv
+$ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
+libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
+xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
+$ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+
+# Install some other deps
+$ sudo apt install graphviz python3-distutils
+
+# Install Yarn, PIP, the ProtoBuf compiler
 $ sudo apt install yarn python-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
@@ -51,11 +59,6 @@ $ pip install pipenv
 
 You might need to also install some extra packages. See https://github.com/pyenv/pyenv/wiki/common-build-problems for details.
 
-```bash
-$ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
-libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python-openssl git
-```
 
 Probably not needed, but in case you want to update your Node installation:
 
