@@ -1,5 +1,9 @@
-Thanks for your interest in helping improve Streamlit! 🎉
+This is the Streamlit wiki. Please contribute!
 
-**🤓 If you are looking for Streamlit's documentation, go here instead: https://streamlit.io/docs**
+### Documentation
+* Official documentation with tutorials and API reference: https://streamlit.io/docs
+* How to contribute to Streamlit: [[Contributing]]
 
-If you are a new contributor, everything you need to started is [here](https://github.com/streamlit/streamlit/wiki/Contributing).
+### Questions, answers, discussion
+* Check out our [[FAQ]]!
+* If the answer is not in the FAQ, ask a question at https://discuss.streamlit.io
