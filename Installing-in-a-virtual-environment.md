@@ -1,14 +1,12 @@
-# How to install Streamlit in a virtual environment
-
-## Windows
+# Windows
 
 Streamlit's officially-supported environment manager on Windows is [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/).
 
-### Install Anaconda
+## Install Anaconda
 
 Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/anaconda/install/windows/).
 
-### Create a new environment with Streamlit
+## Create a new environment with Streamlit
 
 1. Follow the steps in [this section](https://docs.anaconda.com/anaconda/navigator/getting-started/#managing-environments) of the Anaconda "Getting Started" page
 
@@ -30,7 +28,7 @@ Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/a
 
    Streamlit's Hello app should appear in a new tab in your web browser!
 
-### Use your new environment
+## Use your new environment
 
 1. In Anaconda Navigator, open a terminal in your environment (see step 2 above).
 2. In the terminal that appears, use Streamlit as usual:
@@ -39,11 +37,11 @@ Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/a
    streamlit run myfile.py
    ```
 
-## Mac / Linux
+# Mac / Linux
 
 Streamlit's officially-supported environment manager on Mac and Linux is Pipenv. See instructions on how to install and use it below.
 
-### Install Pipenv
+## Install Pipenv
 
 1. Install `pip`.
 
@@ -68,7 +66,7 @@ Streamlit's officially-supported environment manager on Mac and Linux is Pipenv.
    pip3 install pipenv
    ```
 
-### Create a new environment with Streamlit
+## Create a new environment with Streamlit
 
 1. Go to the folder where your project will live:
 
@@ -103,7 +101,7 @@ Streamlit's officially-supported environment manager on Mac and Linux is Pipenv.
 
    Streamlit's Hello app should appear in a new tab in your web browser!
 
-### Use your new environment
+## Use your new environment
 
 1. Any time you want to use the new environment, you first need to go to your project folder (where the `Pipenv` file lives) and run:
 
