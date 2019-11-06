@@ -1,4 +1,4 @@
-# Windows
+# On Windows
 
 Streamlit's officially-supported environment manager on Windows is [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/).
 
@@ -37,7 +37,7 @@ Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/a
    streamlit run myfile.py
    ```
 
-# Mac / Linux
+# On Mac / Linux
 
 Streamlit's officially-supported environment manager on Mac and Linux is Pipenv. See instructions on how to install and use it below.
 
