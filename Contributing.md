@@ -68,13 +68,13 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 
 #### Windows
 
-Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing Streamlit development on Windows, we suggest using Microsoft's WSL ("Windows Subsystem for Linux"):
+Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing Streamlit development on Windows, we suggest using Microsoft's WSL ("Windows Subsystem for Linux"). These steps were last tested on 2019-11-18.
 
 * [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), using the Ubuntu image from the Microsoft Store
 * [Make sure your WSL supports chmod/chown](https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/).
 * Follow the [Ubuntu setup instructions above](#Ubuntu), with the following modifications:
-    - Install a Python version using pyenv
-        + E.g. `$ pyenv install 3.7.5 && pyenv global 3.7.5`
+    - Install a Python version using pyenv with the `CONFIGURE_OPTS=--enable-shared` flag set:
+        + `$ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5`
     - When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH, to avoid pipenv trying to use other Python installations on your machine:
         + E.g. ``$ pipenv --three --python=`which python` ``
 
