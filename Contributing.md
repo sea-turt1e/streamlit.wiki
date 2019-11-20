@@ -72,11 +72,18 @@ Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing 
 
 * [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), using the Ubuntu image from the Microsoft Store
 * [Make sure your WSL supports chmod/chown](https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/).
+* If you have Windows versions of Streamlit build dependencies installed (e.g. Python, nodejs), you may want to consider removing the Windows path from your Linux $PATH, to prevent conflicts.
+  * [See the WSL Release Notes](https://docs.microsoft.com/en-us/windows/wsl/release-notes#build-17713) for instructions on editing your wsl.conf file. You'll want to set `appendWindowsPath=false`.
 * Follow the [Ubuntu setup instructions above](#Ubuntu), with the following modifications:
-    - Install a Python version using pyenv with the `CONFIGURE_OPTS=--enable-shared` flag set:
-        + `$ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5`
-    - When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH, to avoid pipenv trying to use other Python installations on your machine:
-        + E.g. ``$ pipenv --three --python=`which python` ``
+
+```bash
+# Install a Python version using pyenv with the `CONFIGURE_OPTS=--enable-shared` flag set:
+$ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5
+
+# When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH, 
+# to avoid pipenv trying to use other Python installations on your machine:
+$ pipenv --three --python=`which python`
+```
 
 ### 2. Grab the code
 
