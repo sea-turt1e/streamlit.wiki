@@ -50,8 +50,8 @@ $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installe
 # Install some other deps
 $ sudo apt install graphviz python3-distutils
 
-# Install Yarn, PIP, the ProtoBuf compiler
-$ sudo apt install yarn python-pip protobuf-compiler libgconf-2-4
+# Install Yarn, pip, Protobuf, npm
+$ sudo apt install yarn npm python-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
 $ pip install pipenv
