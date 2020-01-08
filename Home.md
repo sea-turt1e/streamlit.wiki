@@ -1,7 +1,7 @@
 This is the Streamlit wiki. Please contribute!
 
 ### Documentation
-* Official documentation with tutorials and API reference: https://streamlit.io/docs
+* Official documentation with tutorials and API reference: https://docs.streamlit.io/
 * How to contribute to Streamlit: [[Contributing]]
 
 ### Questions, answers, discussion
