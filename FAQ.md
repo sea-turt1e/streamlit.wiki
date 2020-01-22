@@ -17,8 +17,8 @@ Your webserver would then be set up to “listen” for requests on subdomains c
 
 Check out these two tutorials for Apache2 and Nginx that deal with setting up a webserver to redirect subdomains to different ports:
 
-* [Apache2 subdomains](https://stackoverflow.com/questions/8541182/apache-redirect-to-another-port) 
-* [NGinx subdomains](https://gist.github.com/soheilhy/8b94347ff8336d971ad0)
+ > * [Apache2 subdomains](https://stackoverflow.com/questions/8541182/apache-redirect-to-another-port) 
+ > * [NGinx subdomains](https://gist.github.com/soheilhy/8b94347ff8336d971ad0)
 
 * **Q: How do I deploy Streamlit on Heroku, AWS, Google Cloud, etc...?**<br />
 A: Here are some user-submitted tutorials for different cloud services.  Feel free to add more to the list!
