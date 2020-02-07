@@ -5,5 +5,5 @@ This is the Streamlit wiki. Please contribute!
 * How to contribute to Streamlit: [[Contributing]]
 
 ### Questions, answers, discussion
-* Check out our [[FAQ]]!
-* If the answer is not in the FAQ, ask a question at https://discuss.streamlit.io
+* Check out our [[FAQ]] and [Community Resources](https://github.com/streamlit/streamlit/wiki/Community-Resources)!
+* If the answer is not in the FAQ or Community Resource section, ask a question at https://discuss.streamlit.io
