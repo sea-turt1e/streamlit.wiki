@@ -35,7 +35,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 * Support for custom Plugins [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 * Support for arbitrary HTML and iframes
-* Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/FR%3ALayout)]
+* Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
 * Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
 
 ### 🧘 Not Started
