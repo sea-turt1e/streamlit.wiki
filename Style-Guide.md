@@ -90,6 +90,7 @@ Here are some examples of proper filenames (with counter-examples in parentheses
 Make sure folder names follow the convention as well.  Aim to avoid underscores whenever possible. For example:
 
 * `lib/tests/watcher` (Great)
+* `lib/tests/echotestdata` (Great)
 * `lib/tests/echo_test_data` (OK)
 
 ### Imports
