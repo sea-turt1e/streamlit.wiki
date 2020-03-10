@@ -84,9 +84,13 @@ Here are some examples of proper filenames (with counter-examples in parentheses
 
 * `bootstrap.py` 
 * `case_converters.py` (not "CaseConverters.py")
-* `config_option.py` (not "ConfigOption.py")
 * `script_request_queue.py` (not "ScriptRequestQueue.py")
 * `forward_msg_cache_test.py` (not "ForwardMsgCache_test.py")
+
+Make sure folder names follow the convention as well.  Aim to remove underscores whenever possible. For example:
+
+* `lib/tests/watcher` (Great)
+* `lib/tests/echo_test_data` (OK)
 
 ### Imports
 
