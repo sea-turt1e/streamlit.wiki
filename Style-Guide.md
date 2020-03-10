@@ -76,6 +76,18 @@ We use [PEP8 style](https://pep8.org) for Python code, with a few adjustments:
   - It's OK to use `assert` to check for Streamlit-internal code, though.
 * Inside a module, anything that is declared at the root level MUST be prefixed with a `_` if it's only used inside that module. (That is, anything private must start with `_`)
 
+## Filenames
+
+Per PEP8, Python filenames should all be snake-cased regardless of what they contain.
+
+Here are some examples of proper filenames (with counter-examples in parentheses):
+
+* `bootstrap.py` 
+* `case_converters.py` (not "CaseConverters.py")
+* `config_option.py` (not "ConfigOption.py")
+* `script_request_queue.py` (not "ScriptRequestQueue.py")
+* `forward_msg_cache_test.py` (not "ForwardMsgCache_test.py")
+
 ### Imports
 
 * Imports should be split into groups, in this order:
