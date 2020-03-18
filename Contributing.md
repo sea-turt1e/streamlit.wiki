@@ -226,6 +226,12 @@ You should always write unit tests and end-to-end tests!
   ```
   (You also need to have a dev server running)
 
+* Run flaky tests:
+  ```bash
+  $ ./scripts/run_e2e_tests.sh -f
+  ```
+  (Some tests fail sporadically and have been marked as unreliable)
+
 * Run specific tests:
   TODO: Add instructions here.
 
