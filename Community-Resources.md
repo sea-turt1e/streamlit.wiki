@@ -11,7 +11,9 @@ Here are some community driven pieces that users have found helpful:
 
 ### Code samples and example Streamlit projects
 
--   [Streamlitopedia](https://pmbaumgartner.github.io/streamlitopedia/) 
+-   [Streamlitopedia](https://pmbaumgartner.github.io/streamlitopedia/)
+-   [Awesome Streamlit](https://awesome-streamlit.org/)
+      
 
 ### Deploying Streamlit apps
 Streamlit for Teams will soon have a free community edition for deploying your app. [Sign up](https://streamlit.io/for-teams) for the beta.
