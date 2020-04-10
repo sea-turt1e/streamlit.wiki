@@ -52,7 +52,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 The normal life of a project looks something like:
 
 * 🧘 Not Started → 🔎In Research → 🤔In Design → 👷‍In Development → 🎉 In Public Preview → 🏁Completed
-...but in reality projects it's much more complex than that! Projects can actually move up and down the list, based on new learnings.
+...but in reality it's much more complex than that! Projects can actually move up and down the list, based on new learnings, etc.
 
 * Items on this list reflect what we're hearing from the community, but it's by no means exhaustive! We try to limit this only to projects that are either large eng efforts, require a meaningful amount of product-thinking, and/or are highly anticipated. We also don't list Streamlit For Teams projects here yet 😃 
 
