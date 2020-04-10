@@ -2,7 +2,7 @@ It's been incredible to see the Streamlit community rapidly grow since our launc
 
 Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. As a first step, we're making the Streamlit roadmap public, and soon we’ll also be opening up related specs, designs, and so on. And we're inviting you to contribute to all of it with comments and ideas! Below are the high-level plans for Streamlit as we currently see them. Please let us know what you think in the comments below. If you'd like to read more about the vision component of our roadmap, [here's a forum](https://discuss.streamlit.io/t/the-streamlit-roadmap-big-plans-for-2020/2054/2) topic where we go into more detail.
 
-(The roadmap below was last updated on 2020-02-27)
+(The roadmap below was last updated on 2020-04-10)
 
 ### 🏁 Completed
 
@@ -12,6 +12,7 @@ Below are some recently-complete projects. For a full list, see [changelog](http
 * Support for PyDeck
 * Support for LaTeX
 * Support for emoji shortcodes in Markdown text
+* Better errors and tracebacks on st.cache
 
 ### 🎉 In Public Preview
 
@@ -23,7 +24,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 ### 👷‍ In Development
 
- * Better errors and tracebacks on st.cache
+* Support for custom Plugins [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 
 ### 🤔 In Design
 
@@ -33,7 +34,6 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 ### 🔎 In Research
 
-* Support for custom Plugins [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 * Support for arbitrary HTML and iframes
 * Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
 * Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
