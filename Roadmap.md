@@ -24,7 +24,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 ### 👷‍ In Development
 
-* Support for custom Plugins [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
+* Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 
 ### 🤔 In Design
 
