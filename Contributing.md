@@ -44,7 +44,7 @@ $ sudo apt-get update
 # Install Pyenv for testing multiple Python versions
 $ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python-openssl mysql-client
+xz-utils tk-dev libffi-dev liblzma-dev python-openssl mysql-client libmysqlclient-dev
 $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 
 # Install some other deps
