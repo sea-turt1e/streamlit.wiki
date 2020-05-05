@@ -238,28 +238,14 @@ You should always write unit tests and end-to-end tests!
 * Run tests in local Docker container, for screenshot comparisons:
   TODO: Add instructions here.
 
-
-#### Python 2
-
-For the time being, Streamlit support Python 3 *and* 2. So don't forget to make sure everything works on the latter:
-```
-cd lib
-pipenv --two
-pipenv shell
-cd ..
-make all-devel
-```
-...and then rerun all tests.
-
 #### CircleCI
 
 If you modified the Pipenv file in your PR, you also need to update the PipEnv files so the changes take effect in CircleCI too. Steps:
 
-1. Create an environment with Python 2.7.16
+1. Create an environment with Python 3.7.4
 2. Run `make pipenv-lock`
-3. Make sure a file called `lib/Pipfile.locks/python-2.7.16` got updated
-4. Repeat 1-3 but with Python 3.7.4 instead
-(The Python versions you should do this for are the ones we use in CircleCI. You can find them at `.circleci/config.yml`)
+3. Make sure a file called `lib/Pipfile.locks/python-3.7.4` got updated
+4. Repeat 1-3 for other versions tested in CircleCI (You can find them at `.circleci/config.yml`)
 
 ## Troubleshooting
 
