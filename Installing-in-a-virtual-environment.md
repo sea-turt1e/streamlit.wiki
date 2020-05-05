@@ -56,8 +56,6 @@ Streamlit's officially-supported environment manager on Mac and Linux is Pipenv.
    sudo apt-get install python3-pip
    ```
 
-   (Or `python-pip` if you're still on Python 2)
-
    For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/install-pip-for-python/).
 
 2. Install `pipenv`.
