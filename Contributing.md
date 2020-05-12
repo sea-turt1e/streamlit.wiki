@@ -27,8 +27,8 @@ $ xcode-select --install
 # Install Homebrew
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-# Install Yarn, the Protobuf compiler, and graphviz
-$ brew install yarn protobuf graphviz gawk mysql-client
+# Install Yarn, the Protobuf compiler, graphviz, database, and virtual environment
+$ brew install yarn protobuf graphviz gawk mysql mysql-client unixodbc pipenv
 ```
 
 #### Ubuntu
