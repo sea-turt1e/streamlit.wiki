@@ -129,9 +129,16 @@ So that's:
 $ make all-devel
 ```
 
+Alternatively, if you're not planning on running all our tests locally, you can avoid installing a million test-only dependencies by calling this instead:
+
+```bash
+$ make mini-devel   # Alternative to "all-devel"
+```
+
 What `all-devel` does behind the scenes:
 1. `make init` to install Streamlit's Python and Javascript dependencies,
-   and compile our Protobufs
+   and compile our Protobufs.
+   * If you used `mini-devel`, then you'll install fewer Python dependencies. That's the only difference!
 2. `make install` to build and install Streamlit into your Python environment.
 3. `make develop` to make it so you can edit the Python source files inside
    `lib/streamlit/` and not have to reinstall the Python package with `make
