@@ -13,34 +13,34 @@ Below are some recently-complete projects. For a full list, see [changelog](http
 * Support for LaTeX
 * Support for emoji shortcodes in Markdown text
 * Better errors and tracebacks on st.cache
+* Support for hashing any class in st.cache (using hash_funcs keyword) [discuss](https://discuss.streamlit.io/t/help-us-stress-test-streamlit-s-latest-caching-update/1944/10)
 
 ### 🎉 In Public Preview
 
 These projects are already in Streamlit, but their core feature set has not yet stabilized.
 
 * Ability to upload files with st.file_upload
-* Support for hashing any class in st.cache (using hash_funcs keyword) [discuss](https://discuss.streamlit.io/t/help-us-stress-test-streamlit-s-latest-caching-update/1944/10)
 * Ability to record screencasts from the ☰ menu
 
-### 👷‍ In Development
+### 👷‍ In Development or private beta
 
 * Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
+* Support for arbitrary HTML and iframes
 
 ### 🤔 In Design
 
 * Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
-* Unification of return values
 * Support programmable state
+* Ability to change page metadata (title, favicon, etc.)
 
 ### 🔎 In Research
 
-* Support for arbitrary HTML and iframes
 * Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
 * Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
 
 ### 🧘 Not Started
 
-* Ability to change page metadata (title, favicon, etc.)
+* Unification of return values
 * Support for multi-page navigation
 * Ability to serve data
 * Better support for dashboard use-case
