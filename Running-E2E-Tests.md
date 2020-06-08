@@ -56,5 +56,5 @@ If your device pixel ratio is not 2, create a cypress.env.json file in the front
 Verify your DPR by putting `window.devicePixelRatio` in your chrome developer console with the page zoomed to 100%.
 
 # Docs
-Cypress Guide: https://docs.cypress.io/guides/overview/why-cypress.html
-Cypress API: https://docs.cypress.io/api/api/table-of-contents.html# 
+[Cypress Guide](https://docs.cypress.io/guides/overview/why-cypress.html)
+[Cypress API](https://docs.cypress.io/api/api/table-of-contents.html)
