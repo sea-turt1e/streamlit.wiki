@@ -240,10 +240,10 @@ You should always write unit tests and end-to-end tests! This true for new featu
   (Some tests fail sporadically and have been marked as unreliable)
 
 * Run specific tests:
-  TODO: Add instructions here.
+  See [Running E2E Tests](https://github.com/streamlit/streamlit/wiki/Running-E2E-Tests)
 
 * Run tests in local Docker container, for screenshot comparisons:
-  TODO: Add instructions here.
+  See [Running E2E Tests](https://github.com/streamlit/streamlit/wiki/Running-E2E-Tests)
 
 #### CircleCI
 
