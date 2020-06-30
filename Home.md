@@ -12,5 +12,5 @@ We also have suggestions for installing Streamlit in a virtual environment in Wi
 * 💬 [Discussion Forums](https://discuss.streamlit.io): If the answer is not in the FAQ or Community Resource section, ask a question at https://discuss.streamlit.io
 
 ### Installing in a virtual environment
-* 🏠[Windows](https://github.com/streamlit/streamlit/wiki/Installing-in-a-virtual-environment#on-windows) instructions
-* 🍎[Mac and Linux](https://github.com/streamlit/streamlit/wiki/Installing-in-a-virtual-environment#on-mac--linux) instructions 
+* 🏠 [Windows](https://github.com/streamlit/streamlit/wiki/Installing-in-a-virtual-environment#on-windows) instructions
+* 🍎 [Mac and Linux](https://github.com/streamlit/streamlit/wiki/Installing-in-a-virtual-environment#on-mac--linux) instructions 
