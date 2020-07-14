@@ -21,26 +21,25 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 * Ability to upload files with st.file_upload
 * Ability to record screencasts from the ☰ menu
+* Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
+* Support for arbitrary HTML and iframes
 
 ### 👷‍ In Development or private beta
 
-* Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
-* Support for arbitrary HTML and iframes
+* Ability to change page metadata (title, favicon, etc.)
 
 ### 🤔 In Design
 
 * Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
-* Support programmable state
-* Ability to change page metadata (title, favicon, etc.)
+* Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
 
 ### 🔎 In Research
 
-* Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
-* Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
+* Support programmable state
 
 ### 🧘 Not Started
 
-* Unification of return values
+* Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
 * Support for multi-page navigation
 * Ability to serve data
 * Better support for dashboard use-case
