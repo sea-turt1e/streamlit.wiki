@@ -250,7 +250,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
 If you modified the Pipenv file in your PR, you also need to update the PipEnv files so the changes take effect in CircleCI too. Steps:
 
 1. Create an environment with Python 3.7.4
-2. Run `make pipenv-lock`
+2. Run `make pipenv-install`
 3. Make sure a file called `lib/Pipfile.locks/python-3.7.4` got updated
 4. Repeat 1-3 for other versions tested in CircleCI (You can find them at `.circleci/config.yml`)
 
