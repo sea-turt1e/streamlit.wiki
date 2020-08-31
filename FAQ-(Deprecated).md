@@ -1,4 +1,8 @@
-This FAQ page is a work in progress. Please contribute!
+2020-08-31: This page is deprecated. Please see https://docs.streamlit.io/en/stable/streamlit_faq.html for the FAQ that will be updated going forward
+
+<hr>
+
+~This FAQ page is a work in progress. Please contribute!~
 
 ## Q: How do I set up Streamlit in a virtual environment?
 
