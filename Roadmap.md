@@ -27,15 +27,18 @@ These projects are already in Streamlit, but their core feature set has not yet 
 ### 👷‍ In Development or private beta
 
 * Ability to change page metadata (title, favicon, etc.)
+* Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 
 ### 🤔 In Design
 
 * Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
-* Support for layout containers (Grid, Horizontal, Dialog, Scroll) [[issues](https://github.com/streamlit/streamlit/labels/feature%3A%20layout)]
+
 
 ### 🔎 In Research
 
 * Support programmable state
+* Layout components such as tabs, modals, right sidebar, and more!
+
 
 ### 🧘 Not Started
 
