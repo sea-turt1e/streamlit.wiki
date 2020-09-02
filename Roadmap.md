@@ -14,6 +14,7 @@ Below are some recently-complete projects. For a full list, see [changelog](http
 * Support for emoji shortcodes in Markdown text
 * Better errors and tracebacks on st.cache
 * Support for hashing any class in st.cache (using hash_funcs keyword) [discuss](https://discuss.streamlit.io/t/help-us-stress-test-streamlit-s-latest-caching-update/1944/10)
+* Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
 
 ### 🎉 In Public Preview
 
@@ -30,14 +31,12 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 
 ### 🤔 In Design
-
-* Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
+* Layout components such as tabs, modals, right sidebar, and more!
 
 
 ### 🔎 In Research
 
 * Support programmable state
-* Layout components such as tabs, modals, right sidebar, and more!
 
 
 ### 🧘 Not Started
