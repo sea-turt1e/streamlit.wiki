@@ -24,10 +24,10 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to record screencasts from the ☰ menu
 * Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 * Support for arbitrary HTML and iframes
+* Ability to change page metadata (title, favicon, etc.)
 
 ### 👷‍ In Development or private beta
 
-* Ability to change page metadata (title, favicon, etc.)
 * Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 
 ### 🤔 In Design
