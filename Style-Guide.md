@@ -126,15 +126,12 @@ Make sure folder names follow the convention as well.  Aim to avoid underscores 
 
 Every Python file in Streamlit should start like this:
 ```python
-# -*- coding: utf-8 -*-
 # Copyright etc etc etc
 
 """This is the docstring, if any."""
 
 ```
-Note:
-* Of course, if your file needs a shebang, add it to the top of your file and move everything else down by one line accordingly.
-* The encoding [must be the 1st or 2nd line](https://docs.python.org/3/reference/lexical_analysis.html#encoding-declarations).
+Of course, if your file needs a shebang, add it to the top of your file and move everything else down by one line accordingly.
 
 ### Logging and printing
 
