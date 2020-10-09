@@ -8,8 +8,7 @@ Streamlit's incredible growth has been fueled by its amazingly smart community w
 
 Below are some recently-complete projects. For a full list, see [changelog](https://docs.streamlit.io/changelog.html) and [commits](https://github.com/streamlit/streamlit/commits/develop).
 
-* Ability to set config options via environment variables and command-line flags
-* Support for PyDeck
+* Ability to change page metadata (title, favicon, etc.)
 * Support for LaTeX
 * Support for emoji shortcodes in Markdown text
 * Better errors and tracebacks on st.cache
@@ -24,7 +23,6 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to record screencasts from the ☰ menu
 * Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
 * Support for arbitrary HTML and iframes
-* Ability to change page metadata (title, favicon, etc.)
 * Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 
 ### 👷‍ In Development or private beta
