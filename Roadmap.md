@@ -26,7 +26,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 
 ### 👷‍ In Development or private beta
-* Streamlit Share, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)
+* Streamlit sharing, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)
 
 ### 🤔 In Design
 * Layout components such as tabs, modals, right sidebar, and more!
