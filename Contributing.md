@@ -107,7 +107,7 @@ Create a virtual environment for Streamlit using your favorite tool (`virtualenv
 
 ```bash
 $ cd lib
-$ pipenv --three
+$ pipenv --python 3.8
 ```
 
 Note that, with `pipenv` this process should be done from within the lib/ directory, which is where the project's `Pipfile` lives.
