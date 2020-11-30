@@ -26,7 +26,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
 * Streamlit sharing, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)
 
-### 👷‍In Development
+### 👷‍ In Development
 * Upcoming support for allow-same-origin for custom components
 * Starting development for Theming and Dark mode
 * Starting development for submit button / forms
