@@ -48,7 +48,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * Ability to serve data
 * Better support for dashboard use-case
 * Better support for realtime control interface use-case
-* Ability to change UI theme
+
 
 # Notes
 
