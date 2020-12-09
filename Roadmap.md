@@ -2,7 +2,7 @@ It's been incredible to see the Streamlit community rapidly grow since our launc
 
 Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. As a first step, we're making the Streamlit roadmap public, and soon we’ll also be opening up related specs, designs, and so on. And we're inviting you to contribute to all of it with comments and ideas! Below are the high-level plans for Streamlit as we currently see them. Please let us know what you think in the comments below. If you'd like to read more about the vision component of our roadmap, [here's a forum](https://discuss.streamlit.io/t/the-streamlit-roadmap-big-plans-for-2020/2054/2) topic where we go into more detail.
 
-(The roadmap below was last updated on 2020-04-10)
+(The roadmap below was last updated on 2020-12-2)
 
 ### 🏁 Completed
 
