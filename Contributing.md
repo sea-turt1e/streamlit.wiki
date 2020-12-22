@@ -215,6 +215,11 @@ You should always write unit tests and end-to-end tests! This true for new featu
   $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py
   ```
 
+* Run a specific test inside a test file with:
+  ```bash
+  $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py -k test_that_something_works
+  ```
+
 #### JS unit tests
 
 * Run all with:
