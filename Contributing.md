@@ -212,7 +212,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
 
 * Run a specific test file with:
   ```bash
-  $ pytest lib/tests/streamlit/the_test_name.py
+  $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py
   ```
 
 #### JS unit tests
