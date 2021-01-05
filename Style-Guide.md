@@ -60,6 +60,7 @@ Streamlit uses code autoformatters on presubmit. So most of the style-related wo
 - **Avoid inheritance (prefer composition)**
 - **Avoid methods (prefer non-class functions, or static).** Only use methods if `this` or `self` is needed. And even then, if all you need is to read a couple of values from `this`, prefer passing them as parameters to a non-class function: `foo(this.value1, this.value2)`. This makes it clear that `foo()` does not mutate `this`.
 - **Ask before introducing new dependencies!**
+- **Consider splitting it up your pull request.** Sometimes our pull requests get really big. We recommend pull requests to be a maximum of [250 lines of code changed](https://opensource.com/article/18/6/anatomy-perfect-pull-request).
 
 ### Normal priority
 - Set up your editor to use our `.editorconfig file` (see [editorconfig.org](http://editorconfig.org))
