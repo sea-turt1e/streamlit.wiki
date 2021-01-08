@@ -1,14 +1,22 @@
+# Running all tests
+* Run `run_e2e_tests.sh` script in the scripts directory.
+Take a look at `run_e2e_tests.sh` for more info.
+
 # Running one test
-* Make sure the frontend has been started, yarn start otherwise
+
+*  Run `run_e2e_tests.sh -t <test>`, e.g. `run_e2e_tests.sh -t st_markdown`.
+
+   > **Note** that that's `st_markdown`, without the `.py` or `.spec.js`.
+
+### Manually running one test
+
+* Make sure the frontend has been started, `yarn start` otherwise
 * `streamlit run e2e/scripts/foo.py`
 * `yarn cy:open` to open the Cypress electron app
 * In the `integration` folder click on the corresponding `foo.spec.ts` frontend test file
 You can also use `yarn cy:run` to run tests in the "headless" mode.
 To run a specific test do `yarn cy:run --spec cypress/integration/examples/core/foo.spec.ts`
 
-# Running all tests
-* Run `run_e2e_tests.sh` script in the scripts directory.
-Take a look at `run_e2e_tests.sh` for more info.
 
 # Running the tests using Docker (use this to run Linux on Mac)
 By default, Docker limits VMs to 2 GB of RAM. You should increase this to 4 or 8 GB (via the Docker menu item > Preferences > Advanced), because our webpack build eats all the rams.
