@@ -1,12 +1,12 @@
 # Running all tests
-* Run `run_e2e_tests.sh` script in the scripts directory.
-Take a look at `run_e2e_tests.sh` for more info.
 
-# Running one test
+* Run `scripts/run_e2e_tests.sh`. Take a look at the script for more info.
 
-*  Run `run_e2e_tests.sh -t <test>`, e.g. `run_e2e_tests.sh -t st_markdown`.
+# Running individual tests
 
-   > **Note** that that's `st_markdown`, without the `.py` or `.spec.js`.
+* Pass individual `e2e/test/*.spec.js` test files to the script as `run_e2e_tests.sh <test1> <test2> <test3> ...`.
+   * Example: `run_e2e_tests.sh e2e/specs/st_markdown.spec.js`.
+   * The script automatically spins up a React app server if one isn't running, and runs the corresponding Streamlit app in `e2e/scripts/*.py`.
 
 ### Manually running one test
 
