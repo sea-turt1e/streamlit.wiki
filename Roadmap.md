@@ -1,53 +1,46 @@
-It's been incredible to see the Streamlit community rapidly grow since our launch in October 2019. Even more exciting has been to see users build incredible apps, ask (and answer!) meaningful questions daily, send out pull requests, report bugs, dream up features, write articles, produce videos, put up stickers, and [release balloons](https://twitter.com/arnaudmiribel/status/1217010508710191106?s=20)!
+Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. We share Streamlit's public roadmap and continue to get community feedback on specs, designs, and so on through our [forum](https://discuss.streamlit.io/), Github and community outreach.  Below are the high-level plans for Streamlit as we currently see them. 
 
-Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. As a first step, we're making the Streamlit roadmap public, and soon we’ll also be opening up related specs, designs, and so on. And we're inviting you to contribute to all of it with comments and ideas! Below are the high-level plans for Streamlit as we currently see them. Please let us know what you think in the comments below. If you'd like to read more about the vision component of our roadmap, [here's a forum](https://discuss.streamlit.io/t/the-streamlit-roadmap-big-plans-for-2020/2054/2) topic where we go into more detail.
-
-(The roadmap below was last updated on 2020-12-2)
+(The roadmap below was last updated on 2021-01-28)
 
 ### 🏁 Completed
 
 Below are some recently-complete projects. For a full list, see [changelog](https://docs.streamlit.io/changelog.html) and [commits](https://github.com/streamlit/streamlit/commits/develop).
 
-* Ability to change page metadata (title, favicon, etc.)
-* Support for LaTeX
-* Support for emoji shortcodes in Markdown text
-* Better errors and tracebacks on st.cache
-* Support for hashing any class in st.cache (using hash_funcs keyword) [discuss](https://discuss.streamlit.io/t/help-us-stress-test-streamlit-s-latest-caching-update/1944/10)
-* Ability to stop execution at any point with st.stop [[issue 168](https://github.com/streamlit/streamlit/issues/168)]
+* Support for Custom Components (launched July 2020)
+* Support for `allow-same-origin` in Custom Components (launched December 2020)
+* A new and improved `st.file_uploader` (launched October 2020)
+* Ability to change page metadata (title, favicon, etc.) (launched August 2020)
+* Ability to stop execution at any point with st.stop (launched August 2020)
+* Support for arbitrary HTML and iframes (launched October 2020)
 
 ### 🎉 In Public Preview
 
 These projects are already in Streamlit, but their core feature set has not yet stabilized.
 
-* Ability to upload files with st.file_upload
-* Ability to record screencasts from the ☰ menu
-* Support for Custom Components [[issue 327](https://github.com/streamlit/streamlit/issues/327)]
-* Support for arbitrary HTML and iframes
-* Ability to create horizontal layouts with columns and container. [[Specification](https://www.notion.so/streamlit/Try-out-Horizontal-Layout-7b84e7e470644978be1cf8a7d45b6290)]
-* Streamlit sharing, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)
+* Ability to create horizontal layouts with columns and container. (launched October 2020)
+* We released Streamlit sharing, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)  (launched October 2020) 
 
 ### 👷‍ In Development
-* Upcoming support for allow-same-origin for custom components
-* Starting development for Theming and Dark mode
-* Starting development for submit button / forms
+* Theming and Dark mode
+* Support for grouping widgets together for batched updates (aka forms)
+* Programmable State
+* Streamlit for Teams, the enterprise version of Streamlit sharing.
+* Improvements to DataFrame serialization performance by migrating to PyArrow
 
 ### 🤔 In Design
 
-* Layout components such as tabs, modals, right sidebar, and more!
+* Ability to display editable code blocks in apps (great for tutorials!)
+* Ability to download data from apps
 
 
 ### 🔎 In Research
 
-* Support programmable state
-
+* Support for multi-page navigation
 
 ### 🧘 Not Started
 
-* Support for inline text styles [[issue 664](https://github.com/streamlit/streamlit/issues/664)]
-* Support for multi-page navigation
-* Ability to serve data
-* Better support for dashboard use-case
-* Better support for realtime control interface use-case
+* A new and improved next generation `st.cache`
+* Improvements to the Mobile Experience
 
 
 # Notes
