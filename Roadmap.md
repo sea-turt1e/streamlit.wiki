@@ -53,5 +53,3 @@ The normal life of a project looks something like:
 * Items on this list reflect what we're hearing from the community, but it's by no means exhaustive! We try to limit this only to projects that are either large eng efforts, require a meaningful amount of product-thinking, and/or are highly anticipated. We also don't list Streamlit For Teams projects here yet 😃 
 
 * This list is sorted based on a combination of importance to users and implementation complexity.
-
-* We'll soon start adding design docs for all of these items, as they start getting ready for public consumption.
