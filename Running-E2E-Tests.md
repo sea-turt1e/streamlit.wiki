@@ -8,6 +8,8 @@
    * Example: `run_e2e_tests.sh e2e/specs/st_markdown.spec.js`.
    * The script automatically spins up a React app server if one isn't running, and runs the corresponding Streamlit app in `e2e/scripts/*.py`.
 
+**Note:** The script starts up a React dev server on each run. This takes time. If you plan to run the `scripts/run_e2e_tests.sh` script multiple times (e.g. while developing) we recommend you start a separate running dev server (`cd frontend; yarn start`). The script will detect and reuse your existing instance.
+
 ### Manually running one test
 
 * Make sure the frontend has been started, `yarn start` otherwise
@@ -16,7 +18,6 @@
 * In the `integration` folder click on the corresponding `foo.spec.ts` frontend test file
 You can also use `yarn cy:run` to run tests in the "headless" mode.
 To run a specific test do `yarn cy:run --spec cypress/integration/examples/core/foo.spec.ts`
-
 
 # Running the tests using Docker (use this to run Linux on Mac)
 By default, Docker limits VMs to 2 GB of RAM. You should increase this to 4 or 8 GB (via the Docker menu item > Preferences > Advanced), because our webpack build eats all the rams.
