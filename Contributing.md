@@ -236,7 +236,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
   ```bash
   $ ./scripts/run_e2e_tests.sh
   ```
-  (You also need to have a dev server running)
+  If you don't have a dev server running, the script will start one for you. However, this takes time. If you intend to run this script multiple times (e.g. while developing), you can start a dev server, and the script will detect and use your existing instance.
 
 * Run flaky tests:
   ```bash
