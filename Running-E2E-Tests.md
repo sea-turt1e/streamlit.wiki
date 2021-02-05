@@ -7,8 +7,7 @@
 * Pass individual `e2e/test/*.spec.js` test files to the script as `run_e2e_tests.sh <test1> <test2> <test3> ...`.
    * Example: `run_e2e_tests.sh e2e/specs/st_markdown.spec.js`.
    * The script automatically spins up a React app server if one isn't running, and runs the corresponding Streamlit app in `e2e/scripts/*.py`.
-
-**Note:** The script starts up a React dev server on each run. This takes time. If you plan to run the `scripts/run_e2e_tests.sh` script multiple times (e.g. while developing) we recommend you start a separate running dev server (`cd frontend; yarn start`). The script will detect and reuse your existing instance.
+   * **Note:** The script starts up a React dev server on each run. This takes time. If you plan to run the `scripts/run_e2e_tests.sh` script multiple times (e.g. while developing) we recommend you start a separate running dev server (`cd frontend; yarn start`). The script will detect and reuse your existing instance.
 
 ### Manually running one test
 
