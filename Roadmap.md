@@ -1,6 +1,6 @@
 Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. We share Streamlit's public roadmap and continue to get community feedback on specs, designs, and so on through our [forum](https://discuss.streamlit.io/), Github and community outreach.  Below are the high-level plans for Streamlit as we currently see them. 
 
-(The roadmap below was last updated on 2021-01-28)
+(The roadmap below was last updated on 2021-03-18)
 
 ### 🏁 Completed
 
@@ -12,6 +12,8 @@ Below are some recently-complete projects. For a full list, see [changelog](http
 * Ability to change page metadata (title, favicon, etc.) (launched August 2020)
 * Ability to stop execution at any point with st.stop (launched August 2020)
 * Support for arbitrary HTML and iframes (launched October 2020)
+* Theming and Dark mode (launched March 2021)
+* Support for Tooltips with input widgets (launched March 2021)
 
 ### 🎉 In Public Preview
 
@@ -21,7 +23,7 @@ These projects are already in Streamlit, but their core feature set has not yet 
 * We released Streamlit sharing, the best way to deploy, manage, and share your Streamlit apps with the world. [Sign up now!](https://www.streamlit.io/sharing-sign-up)  (launched October 2020) 
 
 ### 👷‍ In Development
-* Theming and Dark mode
+
 * Support for grouping widgets together for batched updates (aka forms)
 * Programmable State
 * Streamlit for Teams, the enterprise version of Streamlit sharing.
