@@ -38,10 +38,10 @@ These projects are already in Streamlit, but their core feature set has not yet 
 ### 🔎 In Research
 
 * Support for multi-page navigation
+* A new and improved next generation `st.cache`
 
 ### 🧘 Not Started
 
-* A new and improved next generation `st.cache`
 * Improvements to the Mobile Experience
 
 
