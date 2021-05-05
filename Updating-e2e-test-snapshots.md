@@ -4,7 +4,9 @@ When making a PR that makes visual changes to Streamlit, however, it is sometime
 
 ## Running e2e tests using Docker
 
-To facilitate running e2e tests locally in an environment matching the one in CircleCI, we provide a `Dockerfile` that builds an image that mirrors CI. Both [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/) must be installed to be able to work with the image. Once prerequisites are installed, the easiest way to get started is to use the provided `make` targets.
+To facilitate running e2e tests locally in an environment matching the one in CircleCI, we provide a `Dockerfile` that builds an image that mirrors CI. Both [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/) must be installed to be able to work with the image. If you're on MacOS, you'll also want to increase the maximum amount of RAM that Docker allows containers to use (via the Docker menu item > Preferences > Advanced) to 4-8GB since webpack uses a lot of memory.
+
+Once prerequisites are installed, the easiest way to get started is to use the provided `make` targets.
 
 ```bash
 # Build or rebuild the test env image. This normally takes a long time.
@@ -17,13 +19,15 @@ $ make run-test-env
 $ make connect-test-env
 ```
 
-Once you have a terminal open within the docker container, snapshots corresponding to a given e2e test can be updated by running the following command:
+When you have a terminal open within the docker container, snapshots corresponding to a given e2e test can be updated by running the following command:
 
 ```bash
 $ ./scripts/run_e2e_tests.py -u e2e/specs/<name_of_test>.spec.js
 ```
 
 And that's it! The container will write the updated snapshots to your local filesystem, so from there the only things left to do are to commit the updated snapshots and update your PR.
+
+It's also possible to run all e2e tests by not passing a file path to `run_e2e_tests.py`. However, this is generally not recommended due to the length of time it takes to do this in a local environment (vs in CI where parallelization makes a full test suite run much faster).
 
 ### Some caveats
 
