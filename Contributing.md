@@ -236,23 +236,8 @@ You should always write unit tests and end-to-end tests! This true for new featu
 
 #### End-to-end tests
 
-* Run all with:
-  ```bash
-  $ ./scripts/run_e2e_tests.sh
-  ```
-  If you don't have a dev server running, the script will start one for you. However, this takes time. If you intend to run this script multiple times (e.g. while developing), you can start a dev server, and the script will detect and use your existing instance.
-
-* Run flaky tests:
-  ```bash
-  $ ./scripts/run_e2e_tests.sh -f
-  ```
-  (Some tests fail sporadically and have been marked as unreliable)
-
-* Run specific tests:
-  See [Running E2E Tests](https://github.com/streamlit/streamlit/wiki/Running-E2E-Tests)
-
-* Run tests in local Docker container, for screenshot comparisons:
-  See [Running E2E Tests](https://github.com/streamlit/streamlit/wiki/Running-E2E-Tests)
+End-to-end tests are tricky to work with due to how sensitive they are to small environment changes. Because of this,
+we have instructions for test environment setup and running e2e tests in a separate [Running e2e tests and updating snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots) document.
 
 #### CircleCI
 
