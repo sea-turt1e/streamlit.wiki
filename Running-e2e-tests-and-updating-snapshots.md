@@ -22,6 +22,7 @@ $ make connect-test-env
 When you have a terminal open within the docker container, snapshots corresponding to a given e2e test can be updated by running the following command:
 
 ```bash
+# The -u flag tells Cypress to update snapshots.
 $ ./scripts/run_e2e_tests.py -u e2e/specs/<name_of_test>.spec.js
 ```
 
