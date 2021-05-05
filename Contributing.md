@@ -229,7 +229,10 @@ You should always write unit tests and end-to-end tests! This true for new featu
   ```
 
 * Run specific tests:
-  TODO: Add instructions here.
+  ```bash
+  $ cd frontend
+  $ yarn test src/path/to/test_file.test.ts
+  ```
 
 #### End-to-end tests
 
