@@ -1,7 +1,7 @@
 This is the Streamlit wiki. Please contribute!
 
 ### Documentation
-* 📄 [Official documentation](https://docs.streamlit.io/): learn how to use Streamlit and browser our API
+* 📄 [Official documentation](https://docs.streamlit.io/): learn how to use Streamlit and browse our API reference.
 We also have suggestions for installing Streamlit in a virtual environment in Windows, Mac, and Linux.
 * 👷‍♀️ [[Contributing]]: learn about how to contribute to Streamlit
 * 🗺 [[Roadmap]]: check out what what we're planning on releasing next
