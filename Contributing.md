@@ -124,6 +124,8 @@ The basic developer workflow is that you run a React development server on port 
 
 So that's:
 
+NOTE: The node version that streamlit is compatible with is currently Node 14 as of June 29th, 2021. We are not compatible with Node 16 as of now. 
+
 ### 1. One-time setup
 
 ```bash
