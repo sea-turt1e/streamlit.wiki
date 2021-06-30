@@ -12,5 +12,5 @@ If you're thinking about making a contribution to Streamlit, here are a handful 
             - We did a change moving code away from that. Be sure to check out the `[elements` folder](https://github.com/streamlit/streamlit/tree/develop/lib/streamlit/elements) for specific UI element implementations.
     - The front end. We use React and TypeScript here!
         - It all begins in [App.tsx](https://github.com/streamlit/streamlit/blob/develop/frontend/src/App.tsx)
-        - The `[components` folder](https://github.com/streamlit/streamlit/tree/develop/frontend/src/components) contains all of the UX elements for the frontend. Feel free to take a look and see how they connect to the Streamlit API.
-    - Streamlit uses Protocol Buffers to communicate between the server and the web frontend (this is a serialization format). See the `[proto` folder](https://github.com/streamlit/streamlit/tree/develop/proto/streamlit/proto) for more.
+        - The [components folder](https://github.com/streamlit/streamlit/tree/develop/frontend/src/components) contains all of the UX elements for the frontend. Feel free to take a look and see how they connect to the Streamlit API.
+    - Streamlit uses Protocol Buffers to communicate between the server and the web frontend (this is a serialization format). See the [proto folder](https://github.com/streamlit/streamlit/tree/develop/proto/streamlit/proto) for more.
