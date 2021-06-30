@@ -9,7 +9,7 @@ If you're thinking about making a contribution to Streamlit, here are a handful 
     - The Streamlit API. Users import Streamlit in their code and use these features
         - [__init__.py](https://github.com/streamlit/streamlit/blob/develop/lib/streamlit/__init__.py)
         - [delta_generator.py](https://github.com/streamlit/streamlit/blob/develop/lib/streamlit/delta_generator.py)
-            - We did a change moving code away from that. Be sure to check out the `[elements` folder](https://github.com/streamlit/streamlit/tree/develop/lib/streamlit/elements) for specific UI element implementations.
+            - We did a change moving code away from that. Be sure to check out the [elements folder](https://github.com/streamlit/streamlit/tree/develop/lib/streamlit/elements) for specific UI element implementations.
     - The front end. We use React and TypeScript here!
         - It all begins in [App.tsx](https://github.com/streamlit/streamlit/blob/develop/frontend/src/App.tsx)
         - The [components folder](https://github.com/streamlit/streamlit/tree/develop/frontend/src/components) contains all of the UX elements for the frontend. Feel free to take a look and see how they connect to the Streamlit API.
