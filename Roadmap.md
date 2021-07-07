@@ -1,6 +1,6 @@
 Streamlit's incredible growth has been fueled by its amazingly smart community which has always been our best source of ideas. So we'd like to make sure everyone's voices and ideas aren't being lost. We share Streamlit's public roadmap and continue to get community feedback on specs, designs, and so on through our [forum](https://discuss.streamlit.io/), Github and community outreach.  Below are the high-level plans for Streamlit as we currently see them. 
 
-(The roadmap below was last updated on 2021-05-04)
+(The roadmap below was last updated on 2021-07-07)
 
 ### 🏁 Completed
 
@@ -12,9 +12,10 @@ Below are some recently-complete projects. For a full list, see [changelog](http
 * Ability to change page metadata (title, favicon, etc.) (launched August 2020)
 * Ability to stop execution at any point with st.stop (launched August 2020)
 * Support for arbitrary HTML and iframes (launched October 2020)
-* Theming and Dark mode (launched March 2021)
+* [Theming and Dark mode](https://blog.streamlit.io/introducing-theming/) (launched March 2021)
 * Support for Tooltips with input widgets (launched March 2021)
-* Support for grouping widgets together for batched updates, aka `st.form` (launched April 2021)
+* Support for grouping widgets together for batched updates, aka [st.form](https://blog.streamlit.io/introducing-submit-button-and-forms/) (launched April 2021)
+* Support for [Session State](https://blog.streamlit.io/session-state-for-streamlit/) (launched July 2021)
 
 ### 🎉 In Public Preview
 
@@ -25,7 +26,6 @@ These projects are already in Streamlit, but their core feature set has not yet 
 
 ### 👷‍ In Development
 
-* Programmable State
 * Streamlit for Teams, the enterprise version of Streamlit sharing.
 * Improvements to DataFrame serialization performance by migrating to PyArrow
 * New functions to improve the dashboarding experience: `st.card`(Card containers) and `st.dial`(Display Metrics)
