@@ -11,6 +11,7 @@ Once prerequisites are installed, the easiest way to get started is to use the p
 ```bash
 # Build or rebuild the test env image. This normally takes a long time.
 $ make build-test-env
+# If you get an error 137, you need to up your Docker memory.
 
 # Run the built test env image and open a terminal in it.
 $ make run-test-env
