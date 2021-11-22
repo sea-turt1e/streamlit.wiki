@@ -27,8 +27,17 @@ $ xcode-select --install
 # Install Homebrew
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-# Install Yarn, the Protobuf compiler, graphviz, database, and virtual environment
-$ brew install yarn protobuf graphviz gawk mysql mysql-client unixodbc pipenv
+# Install the Protobuf compiler, graphviz, database, and virtual environment
+$ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv
+```
+
+We recommend that you [manage your nodejs installation with nvm](https://github.com/nvm-sh/nvm#install--update-script).
+After following the instructions linked above to install `nvm`, use the following command to install the latest node
+LTS release
+
+```bash
+# Install node 16
+nvm install --lts=gallium
 ```
 
 #### Ubuntu
