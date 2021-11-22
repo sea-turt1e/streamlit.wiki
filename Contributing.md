@@ -129,8 +129,6 @@ $ pipenv shell
 
 ## How to develop Streamlit
 
-**NOTE: The node version that streamlit is compatible with is currently Node 14 (Preferably 14.16.0) as of June 29th, 2021. We are not compatible with Node 16 for now. **
-
 The basic developer workflow is that you run a React development server on port 3000 in one terminal and run Streamlit CLI commands in another terminal.
 
 So that's:
@@ -142,6 +140,8 @@ $ make all-devel
 ```
 
 Alternatively, if you're not planning on running all our tests locally, you can avoid installing a million test-only dependencies by calling this instead:
+
+**NOTE: If you're setting up a development environment on an Apple silicon device, `mini-devel` is currently your only option as some of our test-only dependencies do not build on the architecture. **
 
 ```bash
 $ make mini-devel   # Alternative to "all-devel"
