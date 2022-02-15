@@ -277,3 +277,7 @@ If you modified the Pipenv file in your PR, you also need to update the PipEnv f
   $ cd lib
   $ pipenv install --dev
   ```
+
+## Introducing dependencies
+
+We aim to only introduce dependencies in this project that have reasonable restrictions and comply with various laws. Code licensed outside of BSD and MIT must be approved by @jroes (who will subsequently get legal guidance).
