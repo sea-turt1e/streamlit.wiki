@@ -28,8 +28,10 @@ $ xcode-select --install
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 # Install the Protobuf compiler, graphviz, database, and virtual environment
-$ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv
+$ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv postgresql
 ```
+
+**Installing Node JS and yarn**
 
 We recommend that you [manage your nodejs installation with nvm](https://github.com/nvm-sh/nvm#install--update-script).
 After following the instructions linked above to install `nvm`, use the following command to install the latest node
@@ -39,6 +41,18 @@ LTS release
 # Install node 16
 nvm install --lts=gallium
 ```
+
+**Note:** Node has added Corepack which is a manager of package managers 😱. It supports yarn! You can enable it by running the following:
+
+```bash
+corepack enable
+```
+
+You may need to `brew install corepack` depending on how you installed node.
+
+**ARM based Macs**
+
+If you are running a MacOS computer running on the new chipsets (e.g. M1), you may hit some trouble installing pyodbc This can be solved by installing `unixodbc` and setting some flags. See [this comment](https://github.com/mkleehammer/pyodbc/issues/846#issuecomment-816166371) for help. We found that it just needs to be set once. Be sure to make sure you have the correct version of unixodbc in the commands.
 
 #### Ubuntu
 
