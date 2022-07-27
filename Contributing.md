@@ -82,7 +82,6 @@ $ pip install pipenv
 
 You might need to also install some extra packages. See https://github.com/pyenv/pyenv/wiki/common-build-problems for details.
 
-
 Probably not needed, but in case you want to update your Node installation:
 
 ```bash
@@ -95,17 +94,17 @@ Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing 
 
 Alternately, you can try using Microsoft's WSL ("Windows Subsystem for Linux"), which may work fine, or may result in you slowly dying from thousands of tiny papercuts (these steps were last tested on 2019-11-18):
 
-* [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), using the Ubuntu image from the Microsoft Store
-* [Make sure your WSL supports chmod/chown](https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/).
-* If you have Windows versions of Streamlit build dependencies installed (e.g. Python, nodejs), you may want to consider removing the Windows path from your Linux $PATH, to prevent conflicts.
-  * [See the WSL Release Notes](https://docs.microsoft.com/en-us/windows/wsl/release-notes#build-17713) for instructions on editing your wsl.conf file. You'll want to set `appendWindowsPath=false`.
-* Follow the [Ubuntu setup instructions above](#Ubuntu), with the following modifications:
+- [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), using the Ubuntu image from the Microsoft Store
+- [Make sure your WSL supports chmod/chown](https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/).
+- If you have Windows versions of Streamlit build dependencies installed (e.g. Python, nodejs), you may want to consider removing the Windows path from your Linux $PATH, to prevent conflicts.
+  - [See the WSL Release Notes](https://docs.microsoft.com/en-us/windows/wsl/release-notes#build-17713) for instructions on editing your wsl.conf file. You'll want to set `appendWindowsPath=false`.
+- Follow the [Ubuntu setup instructions above](#Ubuntu), with the following modifications:
 
 ```bash
 # Install a Python version using pyenv with the `CONFIGURE_OPTS=--enable-shared` flag set:
 $ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5
 
-# When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH, 
+# When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH,
 # to avoid pipenv trying to use other Python installations on your machine:
 $ pipenv --three --python=`which python`
 ```
@@ -136,7 +135,6 @@ $ pipenv --python 3.8
 
 Note that, with `pipenv` this process should be done from within the lib/ directory, which is where the project's `Pipfile` lives.
 
-
 ```bash
 $ pipenv shell
 ```
@@ -146,7 +144,7 @@ $ pipenv shell
 If you want to build Streamlit as a conda package on your local machine (needing to do this should be rare), you'll need to install a few extra dependencies so that the `make conda-package` target works.
 
 1. First, install `conda` using your favorite package manager or by following [these instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Both `anaconda` and `miniconda` will work.
-2. Then, run `conda install conda-build`. 
+2. Then, run `conda install conda-build`.
 
 ## How to develop Streamlit
 
@@ -169,13 +167,13 @@ $ make mini-devel   # Alternative to "all-devel"
 ```
 
 What `all-devel` does behind the scenes:
+
 1. `make init` to install Streamlit's Python and Javascript dependencies,
    and compile our Protobufs.
-   * If you used `mini-devel`, then you'll install fewer Python dependencies. That's the only difference!
+   - If you used `mini-devel`, then you'll install fewer Python dependencies. That's the only difference!
 2. `make install` to build and install Streamlit into your Python environment.
 3. `make develop` to make it so you can edit the Python source files inside
-   `lib/streamlit/` and not have to reinstall the Python package with `make
-   install` every time.
+   `lib/streamlit/` and not have to reinstall the Python package with `make install` every time.
 
 (There's also a `make all`, which does a `make all-devel` plus a `make build` — which builds our static assets for when we want to ship the library to users. But this takes a long time and can be avoided for most development.)
 
@@ -192,7 +190,60 @@ Note that this server listens on port `3000` rather than `8501` (i.e. Streamlit'
 production port). Normally you don't have to worry about this, but it may
 matter when you're developing certain features.
 
-### 3. Run Streamlit
+### 3. Make sure your OS protoc version and Python's protobuf are the same version
+
+Open another terminal, start your Python environment and
+make sure protoc version and Python's protobuf are the same version.
+
+If you're using `pipenv`, that's:
+
+```bash
+$ cd lib
+$ pipenv shell
+
+# Print out your System's Protoc version
+$ protoc --version
+
+# Print out your Python's environment Protobuf version, for example: 3.19.4
+$ pip show protobuf
+```
+
+If the versions match, you're good to go, otherwise one need to install `protoc` in the same version as Python's environment `protobuf`.
+
+#### MacOS
+
+```bash
+# Uninstall incompatible protobuf version
+$ brew uninstall --ignore-dependencies protobuf
+```
+
+- Go to [Protobuf releases](https://github.com/protocolbuffers/protobuf/releases)
+- Choose the [Protobuf tag](https://github.com/protocolbuffers/protobuf/tags) which matches Python's environment Protobuf version, for example [3.19.4](https://github.com/protocolbuffers/protobuf/releases/tag/v3.19.4)
+- Download zip containing protoc for your system, example: [protoc-3.19.4-osx-x86_64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.19.4/protoc-3.19.4-osx-x86_64.zip)
+- Install protoc in your path, in MacOS that's:
+
+```bash
+$ curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.19.4/protoc-3.19.4-osx-x86_64.zip
+$ sudo unzip -o protoc-3.19.4-osx-x86_64.zip -d /usr/local bin/protoc
+$ sudo unzip -o protoc-3.19.4-osx-x86_64.zip -d /usr/local 'include/*'
+# Print out your System's Protoc version
+$ protoc --version
+```
+
+- At last confirm that System's Protoc version and Python's environment Protobuf version are the same
+
+```bash
+$ cd lib
+$ pipenv shell
+
+# Print out your System's Protoc version
+$ protoc --version
+
+# Print out your Python's environment Protobuf version, for example: 3.19.4
+$ pip show protobuf
+```
+
+### 4. Run Streamlit
 
 Open another terminal, start your Python environment and run Streamlit.
 
@@ -205,9 +256,13 @@ $ cd ..
 
 # Now run any Streamlit command you want, such as:
 $ streamlit hello
+
+# If you want to run Stramlit without, csrf protection for development purposes:
+$ streamlit hello --server.enableXsrfProtection=false
 ```
 
-### 4. What to do when you modify some code
+### 5. What to do when you modify some code
+
 #### When you modify JS, or CSS code...
 
 Since we use that awesome dev server above, when you change any JS/CSS code everything should automatically _just work_ without the need to restart any of the servers.
@@ -231,36 +286,38 @@ $ make protobuf
 make init
 ```
 
-### 5. Running tests
+### 6. Running tests
 
 You should always write unit tests and end-to-end tests! This true for new features, but also for bugs; this way when you fix a bug you can be sure it will not show up again. So bug-fixing is actually a great way to increase our test coverage where it actually matters.
 
 #### Python unit tests
 
-* Run all with:
+- Run all with:
 
   ```bash
   $ make pytest
   ```
 
-* Run a specific test file with:
+- Run a specific test file with:
+
   ```bash
   $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py
   ```
 
-* Run a specific test inside a test file with:
+- Run a specific test inside a test file with:
   ```bash
   $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py -k test_that_something_works
   ```
 
 #### JS unit tests
 
-* Run all with:
+- Run all with:
+
   ```bash
   $ make jstest
   ```
 
-* Run specific tests:
+- Run specific tests:
   ```bash
   $ cd frontend
   $ yarn test src/path/to/test_file.test.ts
@@ -284,15 +341,16 @@ If you modified the Pipenv file in your PR, you also need to update the PipEnv f
 
 ## Troubleshooting
 
-* On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
+- On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
 
   ```bash
   $ xcode-select --install
   $ sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
   ```
+
   - (See https://github.com/pyenv/pyenv/issues/1219 for more info)
 
-* Unable to run unittests (pytest not installed)
+- Unable to run unittests (pytest not installed)
 
   Ensure the Pipfile's dev packages are installed
 
