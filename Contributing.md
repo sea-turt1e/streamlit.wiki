@@ -359,6 +359,19 @@ If you modified the Pipenv file in your PR, you also need to update the PipEnv f
   $ pipenv install --dev
   ```
 
+- UserWarning: Failed to load image Python extension ...torchvision/image.so. Expected in ...site-packages/torch/lib/libtorch_cpu.dylib
+
+  Ensure missing libraries (in this case libtorch_cpu.dylib) are present in expected location of your Python environment.
+
+  MacOS:
+
+  ```bash
+  $ brew install libtorch
+
+  # Replace path of this command to match your's system environment
+  $ cp /usr/local/lib/libtorch_cpu.dylib /Users/<username>/.local/share/virtualenvs/<pipenv>/lib/python3.8/site-packages/torch/lib/
+  ```
+
 ## Introducing dependencies
 
 We aim to only introduce dependencies in this project that have reasonable restrictions and comply with various laws. Code licensed outside of BSD and MIT must be approved by @jroes (who will subsequently get legal guidance).
