@@ -28,7 +28,7 @@ $ xcode-select --install
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 # Install the Protobuf compiler, graphviz, database, and virtual environment
-$ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv postgresql
+$ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv postgresql pre-commit
 ```
 
 **Installing Node JS and yarn**
@@ -71,7 +71,7 @@ xz-utils tk-dev libffi-dev liblzma-dev python-openssl mysql-client libmysqlclien
 $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 
 # Install some other deps
-$ sudo apt install graphviz python3-distutils
+$ sudo apt install graphviz python3-distutils pre-commit
 
 # Install Yarn, pip, Protobuf, npm
 $ sudo apt install yarn npm python-pip protobuf-compiler libgconf-2-4
@@ -96,6 +96,7 @@ Alternately, you can try using Microsoft's WSL ("Windows Subsystem for Linux"), 
 
 - [Install WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10), using the Ubuntu image from the Microsoft Store
 - [Make sure your WSL supports chmod/chown](https://devblogs.microsoft.com/commandline/chmod-chown-wsl-improvements/).
+- [Make sure you have pre-commit installed and it is available on your path](https://pre-commit.com/#install).
 - If you have Windows versions of Streamlit build dependencies installed (e.g. Python, nodejs), you may want to consider removing the Windows path from your Linux $PATH, to prevent conflicts.
   - [See the WSL Release Notes](https://docs.microsoft.com/en-us/windows/wsl/release-notes#build-17713) for instructions on editing your wsl.conf file. You'll want to set `appendWindowsPath=false`.
 - Follow the [Ubuntu setup instructions above](#Ubuntu), with the following modifications:
