@@ -110,6 +110,13 @@ $ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5
 $ pipenv --three --python=`which python`
 ```
 
+#### Pre-commit hooks
+When Streamlit's pre-commit detects that one of the linters has failed,
+it automatically lints the files and does not allow the commit to pass. 
+Please review the changes after lint has failed and commit them again,
+the second commit should pass,
+because the files were linted after trying to do the first commit.
+
 ### 2. Grab the code
 
 (You probably already know how to do this, but just in case...)
