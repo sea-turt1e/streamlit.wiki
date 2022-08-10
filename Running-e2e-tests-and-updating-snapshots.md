@@ -26,6 +26,10 @@ When you have a terminal open within the docker container, snapshots correspondi
 # The -u flag tells Cypress to update snapshots.
 $ ./scripts/run_e2e_tests.py -u e2e/specs/<name_of_test>.spec.js
 ```
+You can also start the environment and the e2e tests with one command:
+```bash
+./e2e/run_compose.py ./scripts/run_e2e_tests.py -u ./specs/st_code.spec.js
+```
 
 And that's it! The container will write the updated snapshots to your local filesystem, so from there the only things left to do are to commit the updated snapshots and update your PR.
 
