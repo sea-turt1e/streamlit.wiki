@@ -168,8 +168,6 @@ $ make all-devel
 
 Alternatively, if you're not planning on running all our tests locally, you can avoid installing a million test-only dependencies by calling this instead:
 
-**NOTE: If you're setting up a development environment on an Apple silicon device, `mini-devel` is currently your only option as some of our test-only dependencies do not build on the architecture. **
-
 ```bash
 $ make mini-devel   # Alternative to "all-devel"
 ```
