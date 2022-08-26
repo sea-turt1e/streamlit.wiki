@@ -34,12 +34,11 @@ $ brew install protobuf graphviz gawk mysql mysql-client unixodbc pipenv postgre
 **Installing Node JS and yarn**
 
 We recommend that you [manage your nodejs installation with nvm](https://github.com/nvm-sh/nvm#install--update-script).
-After following the instructions linked above to install `nvm`, use the following command to install the latest node
-LTS release
+After following the instructions linked above to install `nvm`, use the following command to install the latest supported node version
 
 ```bash
-# Install node 16
-nvm install --lts=gallium
+# Install supoort
+nvm install
 ```
 
 **Note:** Node has added Corepack which is a manager of package managers 😱. It supports yarn! You can enable it by running the following:
