@@ -119,21 +119,21 @@ because the files were linted after trying to do the first commit.
 But you can run pre-commit hooks manually as needed.
 
 * Run all checks on your staged files by using:
-  ```
+  ```shell
   pre-commit run
   ```
 * Run only `isort` check on your staged files by using:
-  ```
+  ```shell
   pre-commit run isort
   ```
 * Run only `isort` checks on all files by using:
-  ```
+  ```shell
   pre-commit run isort --all-files
   ```
 * Run all checks on all files by using:
-  ```
+  ```shell
   pre-commit run --all-files
-  ```ń
+  ```
 ### 2. Grab the code
 
 (You probably already know how to do this, but just in case...)
