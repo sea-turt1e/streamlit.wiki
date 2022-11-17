@@ -332,6 +332,12 @@ You should always write unit tests and end-to-end tests! This true for new featu
   $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py -k test_that_something_works
   ```
 
+- Some tests require you to [set up credentials](https://github.com/streamlit/streamlit/blob/main/.credentials/README.md) to connect to Snowflake and install [the `snowflake-snowpark-python` package](https://pypi.org/project/snowflake-snowpark-python/), which is only compatible with Python 3.8. They are skipped by default when running tests. To enable them and disable all others, pass the `--require-snowflake` flag to `pytest`. 
+
+  ```bash
+  $ PYTHONPATH=lib pytest --require-snowflake
+  ```
+
 #### JS unit tests
 
 - Run all with:
