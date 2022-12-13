@@ -1,4 +1,4 @@
-1. [Install Nix](https://nix.dev/tutorials/install-nix)
+1. [Install Nix](https://nix.dev/tutorials/install-nix) and [enable flakes](https://nixos.wiki/wiki/Flakes)
 
 2. Clone
 
@@ -9,7 +9,7 @@ $ git submodule update --init
 $ cd streamlit
 ```
 
-3. Open up the nix-shell and build the source
+3. Open up the nix develop and build the source
 
 ```
 $ nix-shell
