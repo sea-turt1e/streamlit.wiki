@@ -9,7 +9,7 @@ $ git submodule update --init
 $ cd streamlit
 ```
 
-3. Open up the nix develop and build the source
+3. Start nix develop and build the source
 
 ```
 $ nix develop
