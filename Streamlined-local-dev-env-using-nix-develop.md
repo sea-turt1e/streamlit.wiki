@@ -12,7 +12,7 @@ $ cd streamlit
 3. Open up the nix develop and build the source
 
 ```
-$ nix-shell
+$ nix develop
 $ cd lib
 $ pipenv --python 3.9
 $ pipenv shell
