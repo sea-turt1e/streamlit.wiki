@@ -25,8 +25,6 @@ For each build, a list of all Python dependencies that have been installed is ge
 
 If your build fails due to a new dependency and you're not sure which one exactly, you can see a comparison of your dependencies with the last ones checked in the Github Action logs in the "Diff constraints files" step in your Python build.
 
-Those “known-to-be-working” dependencies are generated per major/minor Python version for all supported Python versions.
-
 ## Cypress snapshots
 
 You can use Github Action to update your snapshots, for details see: [https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots#use-ci-to-generate-snapshots](Use CI to generate snapshots).
