@@ -1,4 +1,4 @@
-Continuous Integration is an important component of making Streamlit robust and stable. We are running a lot of tests for every pull request, for develop branch, and regularly as scheduled jobs.
+Continuous Integration is an important component of making Streamlit robust and stable. We are running a lot of tests for every pull request, for `develop` branch, and regularly as scheduled jobs.
 
 # Python tests
 
@@ -21,10 +21,12 @@ For details, see: [./github/scripts/build_info.py](https://github.com/streamlit/
 
 ## Python dependencies
 
-For each build, a list of all Python dependencies that have been installed is generated, written to a file, and published as an Github artifact. In addition, for successful builds on `develop` branch, these files are also published on `constraints-develop` branch. This way, we track a tested and working set of dependencies.
+For each build, a list of all Python dependencies that have been installed is generated, written to a file, and published as an Github artifact. In addition, for successful builds on `develop` branch, these files are also published on `constraints-develop` branch. This way, we track a tested and working set of dependencies. The list of dependencies is also called constraint files.
 
 If your build fails due to a new dependency and you're not sure which one exactly, you can see a comparison of your dependencies with the last ones checked in the Github Action logs in the "Diff constraints files" step in your Python build.
 
 Those “known-to-be-working” dependencies are generated per major/minor Python version for all supported Python versions.
 
-The list of checked dependencies is also called constraint files.
+## Cypress snapshots
+
+You can use Github Action to update your snapshots, for details see: [https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots#use-ci-to-generate-snapshots](Use CI to generate snapshots).
