@@ -269,7 +269,7 @@ If you're using `venv`, that's:
 
 ```bash
 $ cd lib
-$ pipenv shell
+$ source ./venv/bin/activate
 $ cd ..
 
 # Now run any Streamlit command you want, such as:
@@ -385,7 +385,8 @@ we have instructions for test environment setup and running e2e tests in a separ
   $ brew install libtorch
 
   # Replace path of this command to match your's system environment
-  $ cp /usr/local/lib/libtorch_cpu.dylib /Users/<username>/.local/share/virtualenvs/<pipenv>/lib/python3.8/site-packages/torch/lib/
+  $ cd lib
+  $ cp /usr/local/lib/libtorch_cpu.dylib ./venv/lib/python3.8/site-packages/torch/lib/
   ```
 
 - Test test_streamlit_version fails, for example:
@@ -411,19 +412,19 @@ $ cd streamlit
 # You might need to update your branch, for example: develop
 $ git pull origin develop
 
-# remove pipenv Python's environment in streamlit repository main catalogue
+# remove Python's environment in streamlit repository main directory
 $ rm -rf venv 
 
 $ cd lib
 
-# remove pipenv Python's environment in streamlit lib directory
+# remove Python's environment in streamlit lib directory
 $ rm -rf venv
 
-# repeat steps related to venv Python's environment from the start of Contributing tutorial
+# repeat steps related to Python's environment from the start of Contributing tutorial
 $ python3.8 -m venv
 $ sources ./venv/bin/activate
 
-# cd into streamlit repository main catalogue
+# cd into streamlit repository main directory
 $ cd ..
 
 $ make all-devel
