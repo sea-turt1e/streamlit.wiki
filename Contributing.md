@@ -76,10 +76,7 @@ $ sudo apt install graphviz python3-distutils pre-commit
 $ sudo apt install yarn npm python-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
-$ pip install pipenv
 ```
-
-You might need to also install some extra packages. See https://github.com/pyenv/pyenv/wiki/common-build-problems for details.
 
 Probably not needed, but in case you want to update your Node installation:
 
@@ -104,9 +101,7 @@ Alternately, you can try using Microsoft's WSL ("Windows Subsystem for Linux"), 
 # Install a Python version using pyenv with the `CONFIGURE_OPTS=--enable-shared` flag set:
 $ CONFIGURE_OPTS=--enable-shared pyenv install 3.7.5 && pyenv global 3.7.5
 
-# When creating your `pipenv` environment, make sure pipenv uses the Python in your WSL $PATH,
-# to avoid pipenv trying to use other Python installations on your machine:
-$ pipenv --three --python=`which python`
+$ python -m venv venv
 ```
 
 #### Pre-commit hooks
@@ -151,17 +146,17 @@ $ git checkout -b ${BRANCH_NAME}
 
 ### 3. Create a new Python environment
 
-Create a virtual environment for Streamlit using your favorite tool (`virtualenv`, `pipenv`, etc) and activate it. Here's how we do it with `pipenv`:
+Create a virtual environment for Streamlit using your favorite tool (`virtualenv`, `pipenv`, etc) and activate it. Here's how we do it with [`venv`](https://docs.python.org/3/library/venv.html):
 
 ```bash
 $ cd lib
-$ pipenv --python 3.8
+$ python -m venv venv
 ```
 
-Note that, with `pipenv` this process should be done from within the lib/ directory, which is where the project's `Pipfile` lives.
+Note that, with `venv` this process should be done from any directory, but it is recommended to do it from the `lib/` directory to keep all python files in one directory.
 
 ```bash
-$ pipenv shell
+$ source ./venv/bin/activate
 ```
 
 ### 4. (Optional) Install conda and conda-build
@@ -218,11 +213,11 @@ matter when you're developing certain features.
 Open another terminal, start your Python environment and
 make sure protoc version and Python's protobuf are the same version.
 
-If you're using `pipenv`, that's:
+If you're using `venv`, that's:
 
 ```bash
 $ cd lib
-$ pipenv shell
+$ source ./venv/bin/activate
 
 # Print out your System's Protoc version
 $ protoc --version
@@ -257,7 +252,7 @@ $ protoc --version
 
 ```bash
 $ cd lib
-$ pipenv shell
+$ source ./venv/bin/activate
 
 # Print out your System's Protoc version
 $ protoc --version
@@ -270,7 +265,7 @@ $ pip show protobuf
 
 Open another terminal, start your Python environment and run Streamlit.
 
-If you're using `pipenv`, that's:
+If you're using `venv`, that's:
 
 ```bash
 $ cd lib
@@ -359,15 +354,6 @@ NOTE: Making changes to a react component may cause unit snapshot tests (which a
 End-to-end tests are tricky to work with due to how sensitive they are to small environment changes. Because of this,
 we have instructions for test environment setup and running e2e tests in a separate [Running e2e tests and updating snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots) document.
 
-#### CircleCI
-
-If you modified the Pipenv file in your PR, you also need to update the PipEnv files so the changes take effect in CircleCI too. Steps:
-
-1. Create an environment with Python 3.7.4
-2. Run `make pipenv-install`
-3. Make sure a file called `lib/Pipfile.locks/python-3.7.4` got updated
-4. Repeat 1-3 for other versions tested in CircleCI (You can find them at `.circleci/config.yml`)
-
 ## Troubleshooting
 
 - On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
@@ -385,7 +371,8 @@ If you modified the Pipenv file in your PR, you also need to update the PipEnv f
 
   ```bash
   $ cd lib
-  $ pipenv install --dev
+  $ source ./venv/bin/activate
+  $ make python-init-dev-only
   ```
 
 - UserWarning: Failed to load image Python extension ...torchvision/image.so. Expected in ...site-packages/torch/lib/libtorch_cpu.dylib
@@ -413,9 +400,9 @@ def test_streamlit_version(self):
         + 1.11.1
         ?      ^
 ```
-To fix this make sure you have setup your Python's pipenv environments correctly, upgrade your dependencies or recreate your environment and repeat setup. 
+To fix this make sure you have setup your Python's venv environments correctly, upgrade your dependencies or recreate your environment and repeat setup. 
 
-You might have double environments which mismatch for example by accident you could have created pipenv Python environment inside `streamlit` repository and second one inside `streamlit/lib`. Remove them
+You might have double environments which mismatch for example by accident you could have created venv Python environment inside `streamlit` repository and second one inside `streamlit/lib`. Remove them
 
 ```bash
 # cd into streamlit repository main catalogue
@@ -425,17 +412,16 @@ $ cd streamlit
 $ git pull origin develop
 
 # remove pipenv Python's environment in streamlit repository main catalogue
-$ pipenv --rm  
+$ rm -rf venv 
 
 $ cd lib
 
 # remove pipenv Python's environment in streamlit lib directory
-$ pipenv --rm  
+$ rm -rf venv
 
-# repeat steps related to pipenv Python's environment from the start of Contributing tutorial
-$ pipenv --python 3.8
-$ pipenv shell
-$ pipenv install --dev
+# repeat steps related to venv Python's environment from the start of Contributing tutorial
+$ python3.8 -m venv
+$ sources ./venv/bin/activate
 
 # cd into streamlit repository main catalogue
 $ cd ..
@@ -449,3 +435,5 @@ $ make pytest
 ## Introducing dependencies
 
 We aim to only introduce dependencies in this project that have reasonable restrictions and comply with various laws. Code licensed outside of BSD and MIT must be approved by @jroes (who will subsequently get legal guidance).
+
+Contributions that modify Python dependencies are tested on all supported Python versions. For details, see: [CI Environment](https://github.com/streamlit/streamlit/wiki/CI-Environment)
