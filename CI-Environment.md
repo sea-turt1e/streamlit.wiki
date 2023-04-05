@@ -19,7 +19,7 @@ Checking whether tests should be run for all supported Python versions, or wheth
 
 For details, see: [./github/scripts/build_info.py](https://github.com/streamlit/streamlit/blob/develop/.github/scripts/build_info.py)
 
-**Python dependencies**
+## Python dependencies
 
 For each build, a list of all Python dependencies that have been installed is generated, written to a file, and published as an Github artifact. In addition, for successful builds on `develop` branch, these files are also published on `constraints-develop` branch. This way, we track a tested and working set of dependencies.
 
