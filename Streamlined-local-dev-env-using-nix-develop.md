@@ -14,8 +14,8 @@ $ cd streamlit
 ```
 $ nix develop
 $ cd lib
-$ pipenv --python 3.9
-$ pipenv shell
+$ python -m venv venv
+$ source ./venv/bin/activate
 $ cd ..
 $ make all-devel
 ```
@@ -27,14 +27,15 @@ $ make all-devel
 $ cd frontend && yarn start
 
 # Terminal 2
-$ cd lib && pipenv shell
+$ cd lib && source ./venv/bin/activate
 $ cd .. && streamlit hello
 ```
 
 ## Testing
 
 ```
-$ cd lib && pipenv install --dev && cd ..
+$ cd lib && source ./venv/bin/activate && cd ..
+$ make python-init-dev-only
 $ pytest
 $ make jstest
 ```
