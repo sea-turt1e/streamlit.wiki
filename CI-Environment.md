@@ -2,7 +2,7 @@ Continuous Integration is an important component of making Streamlit robust and 
 
 # Python tests
 
-### Tested Python versions ### 
+## Tested Python versions
 
 Checking whether tests should be run for all supported Python versions, or whether it is enough to check the oldest and latest versions depending on what event triggered the current GitHub Action build to run.
 
