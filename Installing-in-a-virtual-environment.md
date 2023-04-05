@@ -39,30 +39,24 @@ Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/a
 
 # On Mac / Linux
 
-Streamlit's officially-supported environment manager on Mac and Linux is Pipenv. See instructions on how to install and use it below.
+Streamlit's officially-supported environment manager on Mac and Linux is pip. See instructions on how to install and use it below.
 
 ## Install Pipenv
 
-1. Install `pip`.
 
-   On a Mac, that's:
+On a Mac, that's:
 
-   ```sh
-   sudo easy_install pip
-   ```
+```sh
+sudo easy_install pip
+```
 
-   If you use Ubuntu and Python 3, that's:
-   ```sh
-   sudo apt-get install python3-pip
-   ```
+If you use Ubuntu and Python 3, that's:
+```sh
+sudo apt-get install python3-pip
+```
 
-   For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/install-pip-for-python/).
+For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/install-pip-for-python/).
 
-2. Install `pipenv`.
-
-   ```sh
-   pip3 install pipenv
-   ```
 
 ## Create a new environment with Streamlit
 
@@ -75,23 +69,24 @@ Streamlit's officially-supported environment manager on Mac and Linux is Pipenv.
 2. Create a new Pipenv environment in that folder:
 
    ```sh
-   pipenv
+   python -m venv venv
    ```
 
-   When you run the command above, a file called `Pipfile` will appear in `myprojects/`. This file is where your Pipenv environment and its dependencies are declared.
+   When you run the command above, a directory called `venv` will appear in `myprojects/`. This directory is where your Python environment and dependencies are installed.
 
-3. Install Streamlit in your environment:
+3. Activate your environment:
+
+   ```sh
+   source ./vennv/bin/activate
+   ```
+
+4. Install Streamlit in your environment:
 
    ```sh
    pip install streamlit
    ```
 
-   Or if you want to create an easily-reproducible environment, replace `pip` with `pipenv` every time you instal something:
-   ```sh
-   pipenv install streamlit
-   ```
-
-4. Test that the installation worked:
+5. Test that the installation worked:
 
    ```sh
    streamlit hello
@@ -101,10 +96,10 @@ Streamlit's officially-supported environment manager on Mac and Linux is Pipenv.
 
 ## Use your new environment
 
-1. Any time you want to use the new environment, you first need to go to your project folder (where the `Pipenv` file lives) and run:
+1. Any time you want to use the new environment, you first need to go to your project folder (where the `venv` directory lives) and run:
 
    ```sh
-   pipenv shell
+   source ./venv/bin/activate
    ```
 
 2. Now you can use Python and Streamlit as usual:
