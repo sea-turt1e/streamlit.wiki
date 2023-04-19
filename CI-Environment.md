@@ -21,7 +21,7 @@ For details, see: [./github/scripts/build_info.py](https://github.com/streamlit/
 
 Whether tests should be run against all supported Python versions or just checking the oldest and latest version depends on:
 - Kind of build: Canary builds always check all Python versions.
-- PR labels: If you want to check all Python versions, you can add the "dev:full-matrix" label
+- PR labels: If you want to check all Python versions, you can add the `dev:full-matrix` label
 
 ## Python dependencies
 
@@ -29,7 +29,7 @@ For each build, a list of all Python dependencies that have been installed is ge
 
 For the released version of Streamlit, the constraints files are stored in the [`constraints-release`](https://github.com/streamlit/streamlit/tree/constraints-release) branch. Each release also has a `constraints/<VERSION>` tag.
 
-Most pull requests are non-canary builds because they don't modify dependencies, so they use constraint files. Thanks to this, the release of new versions of dependencies does not affect the work of other people, and only one person can take care of dependencies issues. If you modify dependencies in your PR then it is not possible to use constraints files so your PR build will be canary and will not use constraints files. If you want to force always install the latest dependencies, you should add the label "dev:upgrade-dependencies". 
+Most pull requests are non-canary builds because they don't modify dependencies, so they use constraint files. Thanks to this, the release of new versions of dependencies does not affect the work of other people, and only one person can take care of dependencies issues. If you modify dependencies in your PR then it is not possible to use constraints files so your PR build will be canary and will not use constraints files. If you want to force installation the latest dependencies, you should add the label `dev:upgrade-dependencies`. 
 
 If the build fails due to a new dependency and you're not sure which one exactly, you can see a comparison of your dependencies with the last ones checked in the GitHub Action logs in the "Diff constraints files" step in "Python Versions" workflow.
 
