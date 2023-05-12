@@ -13,7 +13,7 @@ This helps make sure:
 1. Two people aren't working on the same thing
 2. This is something Streamlit's maintainers believe should be implemented/fixed
 3. Any API, UI, or deeper architectural changes that need to be implemented have been fully thought through by Streamlit's maintainers
-4. your time is well spent!
+4. Your time is well spent!
 
 ## Style Guide
 
