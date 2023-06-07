@@ -30,7 +30,7 @@ Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/
 $ xcode-select --install
 
 # Install Homebrew
-$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # Install the Protobuf compiler, graphviz, database, and virtual environment
 $ brew install protobuf graphviz gawk mysql mysql-client unixodbc postgresql pre-commit
