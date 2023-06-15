@@ -42,8 +42,8 @@ We recommend that you [manage your nodejs installation with nvm](https://github.
 After following the instructions linked above to install `nvm`, use the following command to install the latest supported node version
 
 ```bash
-# Install supoort
-nvm install
+# Install node
+nvm install node
 ```
 
 **Note:** Node has added Corepack which is a manager of package managers 😱. It supports yarn! You can enable it by running the following:
