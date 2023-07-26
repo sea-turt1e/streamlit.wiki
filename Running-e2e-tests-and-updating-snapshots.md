@@ -61,6 +61,3 @@ If the snapshot you need to update has the same dimensions as the old snapshot, 
 2. Run `./scripts/diffmazing_cropper.sh <path_to_diff_file>`.
 3. Check in the updated snapshot and update your PR.
 
-### SSH-ing into CircleCI
-
-TODO
