@@ -62,7 +62,7 @@ If the snapshot you need to update has the same dimensions as the old snapshot, 
 3. Check in the updated snapshot and update your PR.
 
 
-# Migrating to Playwright for e2e Tests
+# Playwright e2e Tests
 
 As we transition from Cypress to Playwright for end-to-end (e2e) testing, this guide will help you understand the structure and execution of Playwright tests. All Playwright tests are housed in the `e2e/playwright` directory. Each test includes a corresponding Streamlit app script (for instance, `st_dataframe.py`) and a Playwright Pytest file (like `st_dataframe_test.py`). During the test run, the Pytest file will execute the Streamlit script automatically. All the `_test` files are executed automatically in our CI pipeline on every Pull Request (PR).
 
@@ -103,7 +103,7 @@ PWDEBUG=1 pytest name_of_the_test.py -s
 
 ## Accessing Local Test Results
 
-All screenshots are stored in an test-specific folder under `e2e/playwright/snapshots/<os>/`. Any missing screenshots will be generated in this location. For any failed e2e tests, additional resources such as videos, differential screenshots, and traces will be housed in `e2e/playwright/test_results/`. The `snapshot_updates` folder contains all screenshots updated during the test run.
+All screenshots are stored in a test-specific folder under `e2e/playwright/snapshots/<os>/`. Any missing screenshots will be generated in this location. For any failed e2e tests, additional resources such as videos, differential screenshots, and traces will be housed in `e2e/playwright/test_results/`. The `snapshot_updates` folder contains all screenshots updated during the test run.
 
 ## Accessing GitHub Test Results 
 
