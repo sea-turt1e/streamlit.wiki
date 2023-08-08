@@ -15,6 +15,8 @@ This helps make sure:
 3. Any API, UI, or deeper architectural changes that need to be implemented have been fully thought through by Streamlit's maintainers
 4. Your time is well spent!
 
+To be clear: if you open a PR that adds a new feature (and isn't just a bug fix or similar) *without* prior support from the Streamlit team, the chances of getting it merged are *extremely low*. Adding a new feature comes with a lot of baggage, such as thinking through the exact API, making sure it fulfills our standards, and maintaining it in the future – even if it's just a small parameter. 
+
 ## Style Guide
 
 Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
