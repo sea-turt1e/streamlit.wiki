@@ -70,12 +70,16 @@ As we transition from Cypress to Playwright for end-to-end (e2e) testing, this g
 
 To execute all e2e tests locally, use the following command:
 
+> **Note**:
+> If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running the e2e tests.
+
 ```bash
 make playwright
 ```
 
 This command runs all tests in the `e2e/playwright` directory concurrently. Screenshot tests will only operate against your local screenshot version, typically found in the `e2e/playwright/snapshots/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly differing snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e/playwright/snapshots/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
 
+Note: I
 ## Executing a Single Test Locally
 
 Before running a single test, ensure you have executed `make playwright` at least once and installed all necessary test dependencies. Follow the commands below to run an individual test:
