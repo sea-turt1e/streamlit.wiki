@@ -64,7 +64,7 @@ If the snapshot you need to update has the same dimensions as the old snapshot, 
 
 # Playwright e2e Tests
 
-As we transition from Cypress to Playwright for end-to-end (e2e) testing, this guide will help you understand the structure and execution of Playwright tests. All Playwright tests are housed in the `e2e/playwright` directory. Each test includes a corresponding Streamlit app script (for instance, `st_dataframe.py`) and a Playwright Pytest file (like `st_dataframe_test.py`). During the test run, the Pytest file will execute the Streamlit script automatically. All the `_test` files are executed automatically in our CI pipeline on every Pull Request (PR).
+As we transition from Cypress to Playwright for end-to-end (e2e) testing, this guide will help you understand the structure and execution of Playwright tests. All Playwright tests are housed in the `e2e_playwright` directory. Each test includes a corresponding Streamlit app script (for instance, `st_dataframe.py`) and a Playwright Pytest file (like `st_dataframe_test.py`). During the test run, the Pytest file will execute the Streamlit script automatically. All the `_test` files are executed automatically in our CI pipeline on every Pull Request (PR).
 
 ## Running Tests Locally
 
@@ -77,15 +77,14 @@ To execute all e2e tests locally, use the following command:
 make playwright
 ```
 
-This command runs all tests in the `e2e/playwright` directory concurrently. Screenshot tests will only operate against your local screenshot version, typically found in the `e2e/playwright/snapshots/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly differing snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e/playwright/snapshots/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
+This command runs all tests in the `e2e_playwright` directory concurrently. Screenshot tests will only operate against your local screenshot version, typically found in the `e2e_playwright/__snapshots__/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly differing snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e_playwright/__snapshots__/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
 
-Note: I
 ## Executing a Single Test Locally
 
 Before running a single test, ensure you have executed `make playwright` at least once and installed all necessary test dependencies. Follow the commands below to run an individual test:
 
 ```bash
-cd e2e/playwright
+cd e2e_playwright
 pytest name_of_the_test.py -s 
 ```
 
@@ -94,20 +93,20 @@ pytest name_of_the_test.py -s
 To record traces and videos upon failure, activate this feature via CLI options:
 
 ```bash
-cd e2e/playwright
+cd e2e_playwright
 pytest name_of_the_test.py -s --video retain-on-failure --tracing retain-on-failure
 ```
 
 You can find additional CLI options [here](https://playwright.dev/python/docs/test-runners#cli-arguments). Playwright also offers an [interactive debugging mode](https://playwright.dev/python/docs/debug) which can be triggered by running `PWDEBUG=1`:
 
 ```bash
-cd e2e/playwright
+cd e2e_playwright
 PWDEBUG=1 pytest name_of_the_test.py -s
 ```
 
 ## Accessing Local Test Results
 
-All screenshots are stored in a test-specific folder under `e2e/playwright/snapshots/<os>/`. Any missing screenshots will be generated in this location. For any failed e2e tests, additional resources such as videos, differential screenshots, and traces will be housed in `e2e/playwright/test_results/`. The `snapshot_updates` folder contains all screenshots updated during the test run.
+All screenshots are stored in a test-specific folder under `e2e_playwright/__snapshots__/<os>/`. Any missing screenshots will be generated in this location. For any failed e2e tests, additional resources such as videos, differential screenshots, and traces will be housed in `e2e_playwright/test_results/`. The `snapshot_updates` folder contains all screenshots updated during the test run.
 
 ## Accessing GitHub Test Results 
 
