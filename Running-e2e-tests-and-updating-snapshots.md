@@ -88,6 +88,9 @@ cd e2e_playwright
 pytest name_of_the_test.py -s 
 ```
 
+> **Note**:
+> If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running the e2e test.
+
 ## Debugging Tests
 
 To record traces and videos upon failure, activate this feature via CLI options:
