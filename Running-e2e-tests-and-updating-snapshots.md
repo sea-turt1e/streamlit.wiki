@@ -132,3 +132,8 @@ To update screenshots, delete all outdated screenshots locally and push the chan
     ```
 - If you aim to test the app with light & dark themes, use the `themed_app: Page` fixture. For all other scenarios, use the `app: Page` fixture.
 - If you need to wait for an app run to finish, you can use the `wait_for_app_run(page: Page)` utility method from the `conftest.py` file.
+- If you want to run tests in slow-mo, you can specify the [`--slowmo` parameter](https://playwright.dev/python/docs/test-runners#configure-slow-mo). Useful so that you can see what is going on. E.g., to run a test locally in slow-mo with video recording 
+    ```bash
+    cd e2e_playwright
+    pytest name_of_the_test.py -s --video on --slowmo 1000
+    ```
