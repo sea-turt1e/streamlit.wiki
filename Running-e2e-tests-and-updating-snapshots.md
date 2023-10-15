@@ -135,5 +135,5 @@ To update screenshots, delete all outdated screenshots locally and push the chan
 - If you want to run tests in slow-mo, you can specify the [`--slowmo` parameter](https://playwright.dev/python/docs/test-runners#configure-slow-mo). Useful so that you can see what is going on. E.g., to run a test locally in slow-mo with video recording 
     ```bash
     cd e2e_playwright
-    pytest name_of_the_test.py -s --video on --slowmo 1000
+    pytest name_of_the_test.py -s --video on --slowmo 500
     ```
