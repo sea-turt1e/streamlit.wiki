@@ -117,7 +117,7 @@ Upon completion of every [Playwright E2E Tests workflow](https://github.com/stre
 
 <img src="https://github.com/streamlit/streamlit/assets/2852129/2b53b856-2fce-45d1-9a6d-6996719976ad" width="700"/>
 
-The `playwright_snapshots` folder houses all existing and newly generated screenshots. The `playwright_test_results` folder, uploaded only when tests fail, contains additional data such as videos, differential screenshots, traces, as well as all updated screenshots within the `snapshot_updates` folder.
+The `playwright_test_results` folder, uploaded only when tests fail, contains data such as videos, differential screenshots, traces, as well as all updated screenshots within the `snapshot_updates` folder.
 
 ## Updating Screenshots
 
