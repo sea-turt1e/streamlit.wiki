@@ -282,7 +282,7 @@ $ cd ..
 # Now run any Streamlit command you want, such as:
 $ streamlit hello
 
-# If you want to run Stramlit without, csrf protection for development purposes:
+# If you want to run Streamlit without csrf protection for development purposes:
 $ streamlit hello --server.enableXsrfProtection=false
 ```
 
