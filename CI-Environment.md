@@ -37,7 +37,6 @@ If the build fails due to a new dependency and you're not sure which one exactly
 
 
 
+## Playwright snapshots
 
-## Cypress snapshots
-
-You can use Github Action to update your snapshots, for details see: [Use CI to generate snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots#use-ci-to-generate-snapshots).
+You can use Github Action to update your snapshots, for details see: [Use CI to generate snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots#accessing-github-test-results).
