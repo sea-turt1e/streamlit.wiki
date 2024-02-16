@@ -110,3 +110,4 @@ The following pytest **fixtures** are available within `conftest.py`:
     cd e2e_playwright
     pytest name_of_the_test.py -s --video on --slowmo 500
     ```
+- The [`--headed` flag](https://playwright.dev/docs/running-tests#run-tests-in-headed-mode) can be used to watch the test being executed, as a browser window will be opened. There you can also open the DevTools to inspect elements etc. In order to follow what's going on more easily, you can combine it with the `--slowmo` flag.  
