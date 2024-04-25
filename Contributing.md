@@ -65,22 +65,21 @@ If you are running a MacOS computer running on the new chipsets (e.g. M1), you m
 ```bash
 
 # Set up the Yarn repo
-$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+$ corepack prepare yarn@stable --activate
 
 $ sudo apt-get update
 
 # Install Pyenv for testing multiple Python versions
 $ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
 libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python-openssl mysql-client libmysqlclient-dev unixodbc-dev
+xz-utils tk-dev libffi-dev liblzma-dev python3-openssl mysql-client libmysqlclient-dev unixodbc-dev
 $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 
 # Install some other deps
 $ sudo apt install graphviz python3-distutils pre-commit
 
 # Install Yarn, pip, Protobuf, npm
-$ sudo apt install yarn npm python-pip protobuf-compiler libgconf-2-4
+$ sudo apt install yarn npm python3-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
 ```
