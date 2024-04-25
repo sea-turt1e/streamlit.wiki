@@ -63,8 +63,14 @@ If you are running a MacOS computer running on the new chipsets (e.g. M1), you m
 #### Ubuntu
 
 ```bash
-
 # Set up the Yarn repo
+## If `node -v` shows a version < 16.10
+$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+$ source ~/.bashrc
+$ nvm install node
+
+## Install yarn
+$ corepack enable
 $ corepack prepare yarn@stable --activate
 
 $ sudo apt-get update
