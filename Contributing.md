@@ -374,7 +374,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
 - Run specific tests:
   ```bash
   $ cd frontend
-  $ yarn test src/path/to/test_file.test.ts
+  $ yarn workspace @streamlit/lib test src/path/to/test_file.test.ts
   ```
 
 NOTE: Making changes to a react component may cause unit snapshot tests (which are designed to catch unintended changes to jsx/tsx components) to fail. Once you've double-checked that all of the changes in the failing snapshot test are expected, you can follow the prompts that appear after running `make jstest` to update the snapshots, check them into source control, and include them in your PR.
