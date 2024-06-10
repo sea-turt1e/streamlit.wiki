@@ -19,7 +19,7 @@ To be clear: if you open a PR that adds a new feature (and isn't just a bug fix 
 
 ## Style Guide
 
-Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Black](https://github.com/psf/black) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
+Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Ruff](https://github.com/astral-sh/ruff) to autoformat code on presubmit, but some things go beyond what autoformatters can do. So please take a look!
 
 ## How to build Streamlit
 
