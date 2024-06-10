@@ -107,13 +107,6 @@ Make sure folder names follow the convention as well.  Aim to avoid underscores 
   - RIGHT: `from streamlit import mymodule`
 * The exception to the above is classes. You should import them this way:
   - RIGHT: `from streamlit.MyClass import MyClass`
-* Only one import per line:
-  - WRONG: `from streamlit import module1, module2`
-  - RIGHT:
-  ```
-  from streamlit import module1
-  from streamlit import module2
-  ```
 
 ### Docstrings
 
