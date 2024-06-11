@@ -422,21 +422,24 @@ For type-checking, run:
 make mypy
 ```
 
-#### VS-Code Settings
+### VS-Code Settings
+
+For development in VS Code, we recommend installing the [[ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [[mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker)](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions and using the following configuration in the `settings.json`:
 
 ```json
 {
     "[python]": {
-        "editor.formatOnSave": true,
         "editor.defaultFormatter": "charliermarsh.ruff",
         "editor.codeActionsOnSave": {
             "source.organizeImports": "explicit"
         },
+        "editor.formatOnSave": true,
         "editor.formatOnPaste": true,
         "editor.formatOnType": true,
     },
     "ruff.organizeImports": true
 }
+
 ```
 
 ### Javascript / Typescript
