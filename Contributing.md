@@ -384,13 +384,15 @@ NOTE: Making changes to a react component may cause unit snapshot tests (which a
 End-to-end tests are tricky to work with due to how sensitive they are to small environment changes. Because of this,
 we have instructions for test environment setup and running e2e tests in a separate [Running e2e tests and updating snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots) document.
 
-
+### 7. Formatting, linting, and type-checking
 
 We've set up various formatting, linting, and type-checking rules that our Continuous Integration checks to maintain code quality and consistency. Before merging a Pull Request, all formatting and linting rules must be satisfied and passed successfully.
 
 ### Python
 
 For Python, we use ruff for formatting & linting and mypy for type-checking.
+
+#### Formatting
 
 To format all Python code & sort the imports, run the following command:
 
@@ -399,6 +401,10 @@ make pyformat
 
 ```
 
+Alternatively, you can use the `ruff format` command directly.  
+
+#### Linting
+
 To run the linter, use the command below:
 
 ```bash
@@ -406,12 +412,31 @@ make pylint
 
 ```
 
-Alternatively, you can use the `ruff check` and `ruff format` commands directly.  
+Alternatively, you can use the `ruff check` command directly.  
+
+#### Type-checking
 
 For type-checking, run:
 
 ```bash
 make mypy
+```
+
+#### VS-Code Settings
+
+```json
+{
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit"
+        },
+        "editor.formatOnPaste": true,
+        "editor.formatOnType": true,
+    },
+    "ruff.organizeImports": true
+}
 ```
 
 ### Javascript / Typescript
