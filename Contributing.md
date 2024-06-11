@@ -384,6 +384,59 @@ NOTE: Making changes to a react component may cause unit snapshot tests (which a
 End-to-end tests are tricky to work with due to how sensitive they are to small environment changes. Because of this,
 we have instructions for test environment setup and running e2e tests in a separate [Running e2e tests and updating snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots) document.
 
+
+
+We've set up various formatting, linting, and type-checking rules that our Continuous Integration checks to maintain code quality and consistency. Before merging a Pull Request, all formatting and linting rules must be satisfied and passed successfully.
+
+### Python
+
+For Python, we use ruff for formatting & linting and mypy for type-checking.
+
+To format all Python code & sort the imports, run the following command:
+
+```bash
+make pyformat
+
+```
+
+To run the linter, use the command below:
+
+```bash
+make pylint
+
+```
+
+Alternatively, you can use the `ruff check` and `ruff format` commands directly.  
+
+For type-checking, run:
+
+```bash
+make mypy
+```
+
+### Javascript / Typescript
+
+For Javascript/Typescript, we utilize Prettier and ESLint.
+
+To format your code, run this command:
+
+```bash
+make jsformat
+
+```
+
+To initiate the linting process, use this command:
+
+```bash
+make jslint
+```
+
+For type-checking, run:
+
+```bash
+make tstypecheck
+```
+
 ## Troubleshooting
 
 - On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
