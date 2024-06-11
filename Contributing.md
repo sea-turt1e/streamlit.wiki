@@ -390,7 +390,7 @@ We've set up various formatting, linting, and type-checking rules that our Conti
 
 ### Python
 
-For Python, we use ruff for formatting & linting and mypy for type-checking.
+For Python, we use [ruff](https://github.com/astral-sh/ruff) for formatting & linting and [mypy](https://github.com/python/mypy) for type-checking.
 
 #### Formatting
 
@@ -424,7 +424,7 @@ make mypy
 
 #### VS-Code Settings
 
-For development in VS Code, we recommend installing the [ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions and using the following configuration in the `settings.json`:
+For development in VS Code, we recommend installing the [ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions with the following configuration (in the `settings.json`):
 
 ```json
 {
