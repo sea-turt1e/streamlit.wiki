@@ -422,7 +422,7 @@ For type-checking, run:
 make mypy
 ```
 
-### VS-Code Settings
+#### VS-Code Settings
 
 For development in VS Code, we recommend installing the [ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions and using the following configuration in the `settings.json`:
 
