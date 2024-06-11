@@ -424,7 +424,7 @@ make mypy
 
 ### VS-Code Settings
 
-For development in VS Code, we recommend installing the [[ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff)](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [[mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker)](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions and using the following configuration in the `settings.json`:
+For development in VS Code, we recommend installing the [ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions and using the following configuration in the `settings.json`:
 
 ```json
 {
@@ -446,6 +446,8 @@ For development in VS Code, we recommend installing the [[ruff](https://marketpl
 
 For Javascript/Typescript, we utilize Prettier and ESLint.
 
+#### Formatting
+
 To format your code, run this command:
 
 ```bash
@@ -453,11 +455,15 @@ make jsformat
 
 ```
 
+#### Linting
+
 To initiate the linting process, use this command:
 
 ```bash
 make jslint
 ```
+
+#### Type-checking
 
 For type-checking, run:
 
