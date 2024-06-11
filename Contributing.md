@@ -438,6 +438,7 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
         "editor.formatOnType": true,
     },
     "ruff.organizeImports": true
+    "mypy-type-checker.importStrategy": "fromEnvironment",
 }
 
 ```
