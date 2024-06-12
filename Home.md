@@ -4,7 +4,7 @@ This is the Streamlit wiki. Please contribute!
 * 📄 [Official documentation](https://docs.streamlit.io/): learn how to use Streamlit and browse our API reference.
 We also have suggestions for installing Streamlit in a virtual environment in Windows, Mac, and Linux.
 * 👷‍♀️ [[Contributing]]: learn about how to contribute to Streamlit
-* 🗺 [[Roadmap]]: check out what what we're planning on releasing next
+* 🗺 [Roadmap](https://roadmap.streamlit.app/): check out what what we're planning on releasing next
 
 ### Questions, answers, discussion
 * 🔮 [FAQ](https://docs.streamlit.io/en/stable/streamlit_faq.html): answers to the most common questions we hear
