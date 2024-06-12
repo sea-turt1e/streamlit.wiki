@@ -214,78 +214,7 @@ Note that this server listens on port `3000` rather than `8501` (i.e. Streamlit'
 production port). Normally you don't have to worry about this, but it may
 matter when you're developing certain features.
 
-### 3. Make sure your OS protoc version and Python's protobuf are the same version
-
-Open another terminal, start your Python environment and
-make sure protoc version and Python's protobuf are the same version.
-
-If you're using `venv`, that's:
-
-```bash
-$ cd lib
-$ source ./venv/bin/activate
-
-# Print out your System's Protoc version
-$ protoc --version
-
-# Print out your Python's environment Protobuf version, for example: 3.19.4
-$ pip show protobuf
-```
-
-If the versions match, you're good to go, otherwise one need to install `protoc` in the same version as Python's environment `protobuf`.
-
-#### MacOS
-
-```bash
-# Uninstall incompatible protobuf version
-$ brew uninstall --ignore-dependencies protobuf
-```
-
-- Go to [Protobuf releases](https://github.com/protocolbuffers/protobuf/releases)
-- Choose the [Protobuf tag](https://github.com/protocolbuffers/protobuf/tags) which matches Python's environment Protobuf version, for example [3.20.0](https://github.com/protocolbuffers/protobuf/releases/tag/v3.20.0)
-- Download zip containing protoc for your system, example: [protoc-3.20.0-osx-x86_64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip)
-- Install protoc in your path, on MacOS that's:
-
-```bash
-$ curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip
-$ sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local bin/protoc
-$ sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local 'include/*'
-# Print out your System's Protoc version
-$ protoc --version
-```
-
-<details>
-<summary>On Linux (ARM) that's:</summary>
-
-```bash
-curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-linux-aarch_64.zip
-sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local bin/protoc
-sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local 'include/*'
-
-# (optional) remove old version
-rm /usr/bin/protoc
-ln -s /usr/local/bin/protoc /usr/bin/protoc
-
-# Print out your System's Protoc version
-protoc --version
-```
-
-</details>
-
-- At last confirm that System's Protoc version and Python's environment Protobuf version are the same
-
-```bash
-$ cd lib
-$ source ./venv/bin/activate
-
-# Print out your System's Protoc version
-$ protoc --version
-
-# Print out your Python's environment Protobuf version, for example: 3.19.4
-$ pip show protobuf
-```
-
-### 4. Run Streamlit
+### 3. Run Streamlit
 
 Open another terminal, start your Python environment and run Streamlit.
 
@@ -375,8 +304,7 @@ NOTE: Making changes to a react component may cause unit snapshot tests (which a
 
 #### End-to-end tests
 
-End-to-end tests are tricky to work with due to how sensitive they are to small environment changes. Because of this,
-we have instructions for test environment setup and running e2e tests in a separate [Running e2e tests and updating snapshots](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots) document.
+You can find information about our e2e testing setup [here](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots).
 
 ### 7. Formatting, linting, and type-checking
 
