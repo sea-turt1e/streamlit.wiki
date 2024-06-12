@@ -1,8 +1,22 @@
 This guide will help you understand the structure and execution of Playwright tests. All Playwright tests are stored in the `e2e_playwright` directory. Each test includes a corresponding Streamlit app script (for instance, `st_dataframe.py`) and a Playwright Pytest file (like `st_dataframe_test.py`). During the test run, the Pytest file will execute the Streamlit script automatically. All the `_test` files are executed automatically in our CI pipeline on every Pull Request (PR).
 
-## Running test locally
+## Executing a single test locally
 
-To execute all e2e tests locally, use the following command:
+Before running a single test, ensure you have installed all necessary test dependencies. Follow the commands below to run an individual test:
+
+> **Note**:
+> If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running an e2e test. Otherwise, it might use old frontend assets.
+
+```bash
+cd e2e_playwright
+pytest name_of_the_test.py -s
+```
+
+Screenshot tests will only operate against your local operating system version, typically found in the `e2e_playwright/__snapshots__/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly different snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e_playwright/__snapshots__/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
+
+## Running all tests locally
+
+Since running all e2e tests locally will take a long time, it is not required or recommended to do that. However, if you like to execute all e2e tests locally, use the following command:
 
 > **Note**:
 > If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running the e2e tests.
@@ -10,20 +24,6 @@ To execute all e2e tests locally, use the following command:
 ```bash
 make playwright
 ```
-
-This command runs all tests in the `e2e_playwright` directory concurrently. Screenshot tests will only operate against your local operating system version, typically found in the `e2e_playwright/__snapshots__/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly different snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e_playwright/__snapshots__/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
-
-## Executing a single test locally
-
-Before running a single test, ensure you have executed `make playwright` at least once and installed all necessary test dependencies. Follow the commands below to run an individual test:
-
-```bash
-cd e2e_playwright
-pytest name_of_the_test.py -s
-```
-
-> **Note**:
-> If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running an e2e test. Otherwise, it might use old frontend assets.
 
 ## Debugging tests
 
