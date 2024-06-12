@@ -6,6 +6,7 @@ To execute all e2e tests locally, use the following command:
 
 > **Note**:
 > If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running the e2e tests.
+
 ```bash
 make playwright
 ```
@@ -23,6 +24,7 @@ pytest name_of_the_test.py -s
 
 > **Note**:
 > If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running an e2e test. Otherwise, it might use old frontend assets.
+
 ## Debugging tests
 
 You can record traces and videos upon failures via:
