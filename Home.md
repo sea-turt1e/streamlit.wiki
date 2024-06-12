@@ -1,5 +1,3 @@
-This is the Streamlit wiki. Please contribute!
-
 ### Documentation
 * 📄 [Official documentation](https://docs.streamlit.io/): learn how to use Streamlit and browse our API reference.
 We also have suggestions for installing Streamlit in a virtual environment in Windows, Mac, and Linux.
