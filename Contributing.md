@@ -117,6 +117,7 @@ $ python -m venv venv
 ```
 
 #### Pre-commit hooks
+
 When Streamlit's pre-commit detects that one of the linters has failed,
 it automatically lints the files and does not allow the commit to pass. 
 Please review the changes after lint has failed and commit them again,
@@ -129,18 +130,11 @@ But you can run pre-commit hooks manually as needed.
   ```shell
   pre-commit run
   ```
-* Run only `isort` check on your staged files by using:
-  ```shell
-  pre-commit run isort
-  ```
-* Run only `isort` checks on all files by using:
-  ```shell
-  pre-commit run isort --all-files
-  ```
 * Run all checks on all files by using:
   ```shell
   pre-commit run --all-files
   ```
+
 ### 2. Grab the code
 
 (You probably already know how to do this, but just in case...)
