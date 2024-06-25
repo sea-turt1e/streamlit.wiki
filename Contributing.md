@@ -63,11 +63,18 @@ If you are running a MacOS computer running on the new chipsets (e.g. M1), you m
 #### Ubuntu
 
 ```bash
+# Install some essentials
+$ apt-get install -y sudo curl git unzip
+
 # Set up the Yarn repo
 ## If `node -v` shows a version < 16.10
 $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 $ source ~/.bashrc
 $ nvm install node
+## After you have cloned streamlit (see next sections), you have to run
+## cd frontend/
+## yarn set version 1.22.21 # maybe has to be executed twice
+## yarn --version # has to return '1.22.21'
 
 ## Install yarn
 $ corepack enable
@@ -82,18 +89,12 @@ xz-utils tk-dev libffi-dev liblzma-dev python3-openssl mysql-client libmysqlclie
 $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 
 # Install some other deps
-$ sudo apt install graphviz python3-distutils pre-commit
+$ sudo apt install -y graphviz python3-distutils pre-commit
 
 # Install Yarn, pip, Protobuf, npm
-$ sudo apt install python3-pip protobuf-compiler libgconf-2-4
+$ sudo apt install -y python3-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
-```
-
-Probably not needed, but in case you want to update your Node installation:
-
-```bash
-curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 ```
 
 #### Windows
@@ -189,6 +190,47 @@ Alternatively, if you're not planning on running all our tests locally, you can 
 ```bash
 $ make mini-devel   # Alternative to "all-devel"
 ```
+
+> [!IMPORTANT]
+> Make sure that the yarn version is `1.22.21` by executing `cd frontend/ && yarn --version`. If it is a different version, go into the `frontend/` directory and run `yarn set version 1.22.21` (perhaps has to be executed twice!). \
+> **Experimental Fix**: If a different yarn version is used, the `yarn.lock` might change - you could remove it
+> for local build - and some tools might not be found. In the past we have seen the protobuf-generation to
+> fail which can be fixed by `cd frontend/ && yarn add protobufjs-cli`.
+
+> [!IMPORTANT]
+> If the `protoc` command fails and there is a version mismatch reported, try to install the correct version.
+> - Go to [Protobuf releases](https://github.com/protocolbuffers/protobuf/releases)
+> - Choose the [Protobuf tag](https://github.com/protocolbuffers/protobuf/tags) which matches Python's > > environment Protobuf version, for example [3.20.0](https://github.com/protocolbuffers/protobuf/releases/tag/> v3.20.0)
+> - Download zip containing protoc for your system, example: [protoc-3.20.0-osx-x86_64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip)
+>
+> <details>
+> <summary>Example for macOS</summary>
+>
+> ```bash
+> curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip
+> sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local bin/protoc
+> sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local 'include/*'
+> # Print out your System's Protoc version
+> protoc --version
+> ```
+> </details>
+>
+> <details>
+> <summary>Example for Linux (ARM)</summary>
+>
+> ```bash
+> curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-linux-aarch_64.zip
+> sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local bin/protoc
+> sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local 'include/*'
+>
+> # (optional) remove old version
+> rm /usr/bin/protoc
+> ln -s /usr/local/bin/protoc /usr/bin/protoc
+>
+> # Print out your System's Protoc version
+> protoc --version
+> ```
+> </details>
 
 What `all-devel` does behind the scenes:
 
