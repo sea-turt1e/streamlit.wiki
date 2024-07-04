@@ -395,16 +395,17 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
     "[python]": {
         "editor.defaultFormatter": "charliermarsh.ruff",
         "editor.codeActionsOnSave": {
-            "source.organizeImports": "explicit"
+            "source.fixAll.ruff": "explicit",
+            "source.organizeImports.ruff": "explicit"
         },
         "editor.formatOnSave": true,
         "editor.formatOnPaste": true,
         "editor.formatOnType": true,
     },
     "ruff.organizeImports": true,
+    "ruff.fixAll": true,
     "mypy-type-checker.importStrategy": "fromEnvironment",
 }
-
 ```
 
 ### Javascript / Typescript
