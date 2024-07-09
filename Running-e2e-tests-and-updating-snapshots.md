@@ -57,6 +57,8 @@ The `playwright_test_results` folder, uploaded only when tests fail, contains da
 
 To update screenshots, delete all outdated screenshots locally and push the changes to your PR. After the CI workflow completes, you can obtain all updated screenshots from the uploaded workflow artifacts. If the updated screenshots are as expected, push them back to your branch.
 
+Note: there is a folder in the artifacts called `snapshot-updates` that makes updating these screenshots easier.
+
 ## Utility methods & fixtures
 
 The following **utility methods** are available within `conftest.py`:
