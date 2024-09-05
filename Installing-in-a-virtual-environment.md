@@ -77,7 +77,7 @@ For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/in
 3. Activate your environment:
 
    ```sh
-   source ./vennv/bin/activate
+   source ./venv/bin/activate
    ```
 
 4. Install Streamlit in your environment:
