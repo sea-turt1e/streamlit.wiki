@@ -52,7 +52,11 @@ nvm install node
 
 ```bash
 corepack enable
+# Install the expected version of yarn as defined in our package.json
+cd frontend
+corepack install
 ```
+
 
 You may need to `brew install corepack` depending on how you installed node.
 
@@ -72,13 +76,10 @@ $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bas
 $ source ~/.bashrc
 $ nvm install node
 ## After you have cloned streamlit (see next sections), you have to run
-## cd frontend/
-## yarn set version 1.22.21 # maybe has to be executed twice
-## yarn --version # has to return '1.22.21'
-
+cd frontend/
 ## Install yarn
 $ corepack enable
-$ corepack prepare yarn@stable --activate
+$ corepack install
 
 $ sudo apt-get update
 
@@ -91,7 +92,7 @@ $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installe
 # Install some other deps
 $ sudo apt install -y graphviz python3-distutils pre-commit
 
-# Install Yarn, pip, Protobuf, npm
+# Install pip, Protobuf, npm
 $ sudo apt install -y python3-pip protobuf-compiler libgconf-2-4
 # (libgconf is for our e2e tests in Cypress)
 
@@ -190,12 +191,6 @@ Alternatively, if you're not planning on running all our tests locally, you can 
 ```bash
 $ make mini-devel   # Alternative to "all-devel"
 ```
-
-> [!IMPORTANT]
-> Make sure that the yarn version is `1.22.21` by executing `cd frontend/ && yarn --version`. If it is a different version, go into the `frontend/` directory and run `yarn set version 1.22.21` (perhaps has to be executed twice!). \
-> **Experimental Fix**: If a different yarn version is used, the `yarn.lock` might change - you could remove it
-> for local build - and some tools might not be found. In the past we have seen the protobuf-generation to
-> fail which can be fixed by `cd frontend/ && yarn add protobufjs-cli`.
 
 > [!IMPORTANT]
 > If the `protoc` command fails and there is a version mismatch reported, try to install the correct version.
