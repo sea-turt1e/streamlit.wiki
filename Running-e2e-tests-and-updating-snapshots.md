@@ -59,7 +59,7 @@ To update screenshots, delete all outdated screenshots locally and push the chan
 
 Note: there is a folder in the artifacts called `snapshot-updates` that makes updating these screenshots easier.
 
-### Automatic update script
+### Automatic screenshot update script
 
 To simplify the process of updating snapshots, we provide a script that can be run locally:
 
