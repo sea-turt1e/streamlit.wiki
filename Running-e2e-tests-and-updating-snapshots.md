@@ -59,6 +59,24 @@ To update screenshots, delete all outdated screenshots locally and push the chan
 
 Note: there is a folder in the artifacts called `snapshot-updates` that makes updating these screenshots easier.
 
+### Automatic update script
+
+To simplify the process of updating snapshots, we provide a script that can be run locally:
+
+```
+make update-snapshots
+```
+
+This script will:
+
+1. Match your local branch with the corresponding Pull Request (PR) on GitHub.
+2. Wait for the latest Playwright e2e workflow run to finish.
+3. Update the snapshots in your local repository once the workflow is complete.
+
+After the script finishes, commit & push all the snapshots that are expected to be updated. Be cautious of flaky tests that might cause unrelated snapshots to change; these should not be pushed or merged.
+
+> **Note**: If you cloned the repository using `https` with a token, the script should work out of the box. If you cloned via `ssh`, the script will prompt you for a Personal Access Token (PAT). You can create one [here](https://github.com/settings/tokens/new) (doesn't require any additional scopes). Alternatively, you can provide the token via command-line arguments: `python scripts/update_e2e_snapshots.py --token MY_TOKEN`
+
 ## Utility methods & fixtures
 
 The following **utility methods** are available within `conftest.py`:
