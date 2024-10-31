@@ -69,7 +69,7 @@ make update-snapshots
 
 This script will:
 
-1. Match your local branch with the corresponding Pull Request (PR) on GitHub.
+1. Match your local branch with the corresponding PR on GitHub.
 2. Wait for the latest Playwright e2e workflow run to finish.
 3. Update the snapshots in your local repository once the workflow is complete.
 
