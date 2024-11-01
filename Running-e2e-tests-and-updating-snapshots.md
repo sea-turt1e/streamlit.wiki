@@ -75,7 +75,7 @@ This script will:
 
 After the script finishes, commit & push all the snapshots that are expected to be updated. Be cautious of flaky tests that might cause unrelated snapshots to change; these should not be pushed or merged.
 
-> **Note**: If you cloned the repository using `https` with a token, the script should work out of the box. If you cloned via `ssh`, the script will prompt you for a Personal Access Token (PAT). You can create one [here](https://github.com/settings/tokens/new) (doesn't require any additional scopes). Alternatively, you can provide the token via command-line arguments: `python scripts/update_e2e_snapshots.py --token MY_TOKEN`
+> **Note**: If you cloned the repository using `https` with a token, the script should work out of the box. If you cloned via `ssh`, the script will prompt you for a Personal Access Token (PAT). You can create one [here](https://github.com/settings/tokens/new) (only requires the `repo/public_repo` scope). Alternatively, you can provide the token via command-line arguments: `python scripts/update_e2e_snapshots.py --token MY_TOKEN`
 
 ## Utility methods & fixtures
 
