@@ -176,3 +176,5 @@ TODO: come up with clear rules about what gets printed using `click` color promp
 ## Assets
 
 * If you need to add image assets, fonts, etc, first check with Streamlit developers (and @tvst in particular) so we can look at the license. If all is good, you'll still need to add a line to the `notices` rule in our `Makefile`, and rerun `make notices`.
+
+![Views](https://api.views-badge.org/badge/st-wiki-styleguide)
