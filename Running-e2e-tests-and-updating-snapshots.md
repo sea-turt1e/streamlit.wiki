@@ -119,3 +119,5 @@ The following pytest **fixtures** are available within `conftest.py`:
     ```
 - The [`--headed` flag](https://playwright.dev/docs/running-tests#run-tests-in-headed-mode) can be used to watch the test being executed, as a browser window will be opened. There you can also open the DevTools to inspect elements etc. In order to follow what's going on more easily, you can combine it with the `--slowmo` flag.  
 - Screenshots of elements within the main container should be under 640px (700px screen height - 60px header height) to avoid being cut off from the top header.
+
+![Views](https://api.views-badge.org/badge/st-wiki-e2etests)
