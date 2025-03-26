@@ -107,3 +107,5 @@ For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/in
    ```sh
    streamlit run myfile.py
    ```
+
+![Views](https://api.views-badge.org/badge/st-wiki-virtualenv)
