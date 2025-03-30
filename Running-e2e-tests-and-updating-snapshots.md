@@ -21,7 +21,7 @@ You can run the test in the [interactive debugging mode](https://playwright.dev/
 make debug-e2e-test e2e_playwright/name_of_the_test.py
 ```
 
-You can find additional CLI options [here](https://playwright.dev/python/docs/test-runners#cli-arguments) for other ways of debugging playwright tests such as recording traces or videos.
+You can find additional CLI options [here](https://playwright.dev/python/docs/test-runners#cli-arguments) for other ways of debugging playwright tests such as recording traces or videos and activating slowmo or headed mode.
 
 ## Accessing local test results
 
