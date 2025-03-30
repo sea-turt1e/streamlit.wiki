@@ -147,8 +147,6 @@ This means you should always have logs, warnings, errors, and notices end up in
 ## Styling Components - CSS-in-JS
 
 * We have removed almost all of the CSS/SCSS in our code, so please do not create new files/(S)CSS styles.
-  * The only exception to use it is globally, which really should not apply.
-* Take a look at the [base theme file](https://github.com/streamlit/streamlit/blob/develop/frontend/src/theme/baseTheme/index.ts). This file encompasses many styling presets. You are welcome to check out the [`primitives`](https://github.com/streamlit/streamlit/tree/develop/frontend/src/theme/primitives) folder to see all the values.
 * When editing or creating a new component that needs styling, add those styles in the form of [styled components](https://emotion.sh/docs/styled) in an accompanying `styled-components.ts` file.
   * We use [Emotion](https://emotion.sh/docs/introduction) Version 10 to style our components
   * All styled components begin with the word `Styled` to indicate it's a styled component.
