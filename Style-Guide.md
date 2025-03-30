@@ -140,17 +140,11 @@ This means you should always have logs, warnings, errors, and notices end up in
 
 * We use the [AirBNB style](https://github.com/airbnb/javascript) for JavaScript and TypeScript.
 
-* **Don't end lines with semi-colons**
-
 * **Before adding a new JS dependency, check its license!**
   - Some licenses that are compatible with ours are: Apache, MIT, BSD, public domain, unlicense, and Creative Commons *without share-alike!*.
   - Incompatible licenses: GPL, AGPL, Creative Commons with share-alike
 
 * After adding a new JS dependency, rerun `make notices` to rebuild the NOTICES file.
-
-* Never use `console.log` or similar functions in final code. Instead use `logMessage()` and other methods from `lib/log`. This will make logs available in dev mode but not in prod — so the final user's console is always clean. And, in the future, we'll likely make `logMessage()` add logs to a buffer so users can send bug reports with logs with a single click in the future.
-
-* If your code has values that depend on CSS styles, import them from SCSS styles directly with `import { SCSS_VARS } from "autogen/scssVariables"`
 
 ## Styling Components - CSS-in-JS
 
