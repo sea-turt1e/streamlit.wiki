@@ -413,6 +413,7 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
     "python.testing.pytestEnabled": true,
     "files.trimTrailingWhitespace": true,
     "editor.codeActionsOnSave": {"source.fixAll": "always"},
+    "search.exclude": {"lib/build/**": true},
 }
 ```
 
