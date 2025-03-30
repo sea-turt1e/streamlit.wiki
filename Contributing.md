@@ -309,24 +309,24 @@ You should always write unit tests and end-to-end tests! This true for new featu
 - Run all with:
 
   ```bash
-  $ make pytest
+  make pytest
   ```
 
 - Run a specific test file with:
 
   ```bash
-  $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py
+  PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py
   ```
 
 - Run a specific test inside a test file with:
   ```bash
-  $ PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py -k test_that_something_works
+  PYTHONPATH=lib pytest lib/tests/streamlit/the_test_name.py -k test_that_something_works
   ```
 
 - Some tests require you to set up credentials to connect to Snowflake and install [the `snowflake-snowpark-python` package](https://pypi.org/project/snowflake-snowpark-python/). Information on how the Snowflake environment is set up is in our [test utils](https://github.com/streamlit/streamlit/blob/8cb5af07743196950aae88a54db7ad327c56a1b0/lib/tests/testutil.py#L106) including environment variables to be set. They are skipped by default when running tests. To enable them and disable all others, pass the `--require-integration` flag to `pytest`. 
 
   ```bash
-  $ PYTHONPATH=lib pytest --require-integration
+  PYTHONPATH=lib pytest --require-integration
   ```
 
 #### JS unit tests
@@ -334,13 +334,13 @@ You should always write unit tests and end-to-end tests! This true for new featu
 - Run all with:
 
   ```bash
-  $ make jstest
+  make jstest
   ```
 
 - Run specific tests:
   ```bash
-  $ cd frontend
-  $ yarn workspace @streamlit/lib test src/path/to/test_file.test.ts
+  cd frontend
+  yarn workspace @streamlit/lib test src/path/to/test_file.test.ts
   ```
 
 NOTE: Making changes to a react component may cause unit snapshot tests (which are designed to catch unintended changes to jsx/tsx components) to fail. Once you've double-checked that all of the changes in the failing snapshot test are expected, you can follow the prompts that appear after running `make jstest` to update the snapshots, check them into source control, and include them in your PR.
@@ -451,8 +451,8 @@ make tstypecheck
 - On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
 
   ```bash
-  $ xcode-select --install
-  $ sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
+  xcode-select --install
+  sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
   ```
 
   - (See https://github.com/pyenv/pyenv/issues/1219 for more info)
@@ -462,9 +462,9 @@ make tstypecheck
   Ensure the Pipfile's dev packages are installed
 
   ```bash
-  $ cd lib
-  $ source ./venv/bin/activate
-  $ make python-init-dev-only
+  cd lib
+  source ./venv/bin/activate
+  make python-init-dev-only
   ```
 
 - Test test_streamlit_version fails, for example:
