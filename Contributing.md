@@ -404,8 +404,14 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
         "editor.formatOnType": true,
     },
     "ruff.organizeImports": true,
+    "ruff.lint.extendSelect": ["E501"],
     "ruff.fixAll": true,
     "mypy-type-checker.importStrategy": "fromEnvironment",
+    "python.analysis.exclude": ["lib/build"],
+    "python.analysis.include": ["lib/**/*", "scripts/**/*", "e2e_playwright/**/*"],
+    "python.analysis.extraPaths": ["./lib"],
+    "eslint.lintTask.enable": true,
+    "editor.codeActionsOnSave": {"source.fixAll": "always"}
 }
 ```
 
