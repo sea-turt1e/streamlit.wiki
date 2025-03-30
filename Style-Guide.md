@@ -113,18 +113,6 @@ Make sure folder names follow the convention as well.  Aim to avoid underscores 
 * All modules that we expect users to interact with must have top-level docstrings. If a user is not meant to interact with a module, docstrings are optional.
 * A docstring should not be a simple re-statement of the function name / class name / filename. For example, this is a bad docstring for DeltaGenerator.py: "Declares the DeltaGenerator class".
 
-
-### Python boilerplate
-
-Every Python file in Streamlit should start like this:
-```python
-# Copyright etc etc etc
-
-"""This is the docstring, if any."""
-
-```
-Of course, if your file needs a shebang, add it to the top of your file and move everything else down by one line accordingly.
-
 ### Logging and printing
 
 The main principle here is "anything the user may want to able to easily pipe
