@@ -412,7 +412,7 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
     "python.analysis.extraPaths": ["./lib"],
     "python.testing.pytestEnabled": true,
     "files.trimTrailingWhitespace": true,
-    "editor.codeActionsOnSave": {"source.fixAll": "always"}
+    "editor.codeActionsOnSave": {"source.fixAll": "always"},
 }
 ```
 
