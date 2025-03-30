@@ -232,8 +232,7 @@ What `all-devel` does behind the scenes:
 1. `make init` to install Streamlit's Python and Javascript dependencies,
    and compile our Protobufs.
    - If you used `mini-devel`, then you'll install fewer Python dependencies. That's the only difference!
-2. `make install` to build and install Streamlit into your Python environment.
-3. `make develop` to make it so you can edit the Python source files inside
+2. `make develop` to make it so you can edit the Python source files inside
    `lib/streamlit/` and not have to reinstall the Python package with `make install` every time.
 
 (There's also a `make all`, which does a `make all-devel` plus a `make build` — which builds our static assets for when we want to ship the library to users. But this takes a long time and can be avoided for most development.)
