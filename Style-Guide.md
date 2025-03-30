@@ -64,10 +64,8 @@ Streamlit uses code autoformatters on presubmit. So most of the style-related wo
 
 ### Normal priority
 - Set up your editor to use our `.editorconfig file` (see [editorconfig.org](http://editorconfig.org))
-- You must include the Streamlit license header in all files. The easiest what to do that when creating a new file is to call `make headers`.
 - Never leave commented-out code in the codebase.
 - Capitalize comments, use proper grammar and punctuation, and no cursing.
-- In comments and docstrings: only 1 space after a period!
 
 ## Python
 
