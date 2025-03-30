@@ -94,12 +94,6 @@ Make sure folder names follow the convention as well.  Aim to avoid underscores 
 
 ### Imports
 
-* Imports should be split into groups, in this order:
-  1. Standard library
-  2. 3rd party
-  3. Streamlit
-* Imports within each group should be sorted
-* Imports should not wrap (makes them easier to sort)
 * Don’t import items from modules; import the entire module instead:
   - WRONG: `from streamlit.mymodule import internal_function`
   - RIGHT: `from streamlit import mymodule`
