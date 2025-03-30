@@ -136,8 +136,6 @@ into a file / another process should go into `stdout`, everything else
 This means you should always have logs, warnings, errors, and notices end up in
 `stderr`. Never `stdout`.
 
-TODO: come up with clear rules about what gets printed using `click` color prompts, and what gets printed via logs.
-
 ## JavaScript / TypeScript
 
 * We use the [AirBNB style](https://github.com/airbnb/javascript) for JavaScript and TypeScript.
