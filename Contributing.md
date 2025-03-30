@@ -460,20 +460,6 @@ make tstypecheck
   $ make python-init-dev-only
   ```
 
-- UserWarning: Failed to load image Python extension ...torchvision/image.so. Expected in ...site-packages/torch/lib/libtorch_cpu.dylib
-
-  Ensure missing libraries (in this case libtorch_cpu.dylib) are present in expected location of your Python environment.
-
-  MacOS:
-
-  ```bash
-  $ brew install libtorch
-
-  # Replace path of this command to match your's system environment
-  $ cd lib
-  $ cp /usr/local/lib/libtorch_cpu.dylib ./venv/lib/python3.8/site-packages/torch/lib/
-  ```
-
 - Test test_streamlit_version fails, for example:
 
 ```python
