@@ -410,7 +410,8 @@ For development in VS Code, we recommend installing the [ruff](https://marketpla
     "python.analysis.exclude": ["lib/build"],
     "python.analysis.include": ["lib/**/*", "scripts/**/*", "e2e_playwright/**/*"],
     "python.analysis.extraPaths": ["./lib"],
-    "eslint.lintTask.enable": true,
+    "python.testing.pytestEnabled": true,
+    "files.trimTrailingWhitespace": true,
     "editor.codeActionsOnSave": {"source.fixAll": "always"}
 }
 ```
