@@ -6,4 +6,4 @@ We also have suggestions for installing Streamlit in a virtual environment in Wi
 
 ### Questions, answers, discussion
 * 🔮 [FAQ](https://docs.streamlit.io/en/stable/streamlit_faq.html): answers to the most common questions we hear
-* 💬 [Discussion Forums](https://discuss.streamlit.io): If the answer is not in the FAQ or Community Resource section, ask a question at https://discuss.streamlit.io
+* 💬 [Discussion Forums](https://discuss.streamlit.io): for all questions not answered in the FAQ or Community Resource section.
