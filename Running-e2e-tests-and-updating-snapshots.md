@@ -8,27 +8,20 @@ Before running a single test, ensure you have installed all necessary test depen
 > If you have implemented changes in the frontend, you might also need to run `make frontend-fast` before running an e2e test. Otherwise, it might use old frontend assets.
 
 ```bash
-cd e2e_playwright
-pytest name_of_the_test.py -s
+make run-e2e-test e2e_playwright/name_of_the_test.py
 ```
 
 Screenshot tests will only operate against your local operating system version, typically found in the `e2e_playwright/__snapshots__/darwin/` folder. This is because our CI pipeline runs on Ubuntu, which may generate slightly different snapshots. To update screenshots locally, simply delete outdated snapshots in `e2e_playwright/__snapshots__/darwin/` and run `make playwright` once. The initial run may fail due to the absence of screenshots.
 
 ## Debugging tests
 
-You can record traces and videos upon failures via:
+You can run the test in the [interactive debugging mode](https://playwright.dev/python/docs/debug) via:
 
 ```bash
-cd e2e_playwright
-pytest name_of_the_test.py -s --video retain-on-failure --tracing retain-on-failure
+make debug-e2e-test e2e_playwright/name_of_the_test.py
 ```
 
-You can find additional CLI options [here](https://playwright.dev/python/docs/test-runners#cli-arguments). Playwright also offers an [interactive debugging mode](https://playwright.dev/python/docs/debug) which can be triggered by running `PWDEBUG=1`:
-
-```bash
-cd e2e_playwright
-PWDEBUG=1 pytest name_of_the_test.py -s
-```
+You can find additional CLI options [here](https://playwright.dev/python/docs/test-runners#cli-arguments) for other ways of debugging playwright tests such as recording traces or videos.
 
 ## Accessing local test results
 
