@@ -93,8 +93,7 @@ $ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installe
 $ sudo apt install -y graphviz python3-distutils pre-commit
 
 # Install pip, Protobuf, npm
-$ sudo apt install -y python3-pip protobuf-compiler libgconf-2-4
-# (libgconf is for our e2e tests in Cypress)
+$ sudo apt install -y python3-pip protobuf-compiler
 
 ```
 
