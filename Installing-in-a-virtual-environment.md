@@ -1,42 +1,3 @@
-# On Windows
-
-Streamlit's officially-supported environment manager on Windows is [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/).
-
-## Install Anaconda
-
-Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/anaconda/install/windows/).
-
-## Create a new environment with Streamlit
-
-1. Follow the steps in [this section](https://docs.anaconda.com/anaconda/navigator/getting-started/#managing-environments) of the Anaconda "Getting Started" page
-
-2. Click the "▶" icon next to your new environment and then "Open terminal":
-
-   !["Open terminal" in Anaconda Navigator](https://i.stack.imgur.com/EiiFc.png)
-
-3. In the terminal that appears, type:
-
-   ```sh
-   pip install streamlit
-   ```
-
-4. Test that the installation worked:
-
-   ```sh
-   streamlit hello
-   ```
-
-   Streamlit's Hello app should appear in a new tab in your web browser!
-
-## Use your new environment
-
-1. In Anaconda Navigator, open a terminal in your environment (see step 2 above).
-2. In the terminal that appears, use Streamlit as usual:
-
-   ```sh
-   streamlit run myfile.py
-   ```
-
 # On Mac / Linux
 
 Streamlit's officially-supported environment manager on Mac and Linux is pip. See instructions on how to install and use it below.
@@ -103,6 +64,45 @@ For other Linux distributions, see [this guide](https://www.makeuseof.com/tag/in
    ```
 
 2. Now you can use Python and Streamlit as usual:
+
+   ```sh
+   streamlit run myfile.py
+   ```
+
+# On Windows
+
+Streamlit's officially-supported environment manager on Windows is [Anaconda Navigator](https://docs.anaconda.com/anaconda/navigator/).
+
+## Install Anaconda
+
+Follow the steps at the [Anaconda installation page](https://docs.anaconda.com/anaconda/install/windows/).
+
+## Create a new environment with Streamlit
+
+1. Follow the steps in [this section](https://docs.anaconda.com/anaconda/navigator/getting-started/#managing-environments) of the Anaconda "Getting Started" page
+
+2. Click the "▶" icon next to your new environment and then "Open terminal":
+
+   !["Open terminal" in Anaconda Navigator](https://i.stack.imgur.com/EiiFc.png)
+
+3. In the terminal that appears, type:
+
+   ```sh
+   pip install streamlit
+   ```
+
+4. Test that the installation worked:
+
+   ```sh
+   streamlit hello
+   ```
+
+   Streamlit's Hello app should appear in a new tab in your web browser!
+
+## Use your new environment
+
+1. In Anaconda Navigator, open a terminal in your environment (see step 2 above).
+2. In the terminal that appears, use Streamlit as usual:
 
    ```sh
    streamlit run myfile.py
