@@ -35,7 +35,7 @@ $ xcode-select --install
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
 # Install the Protobuf compiler, graphviz, database, and virtual environment
-$ brew install protobuf graphviz gawk mysql mysql-client pkg-config unixodbc postgresql pre-commit
+$ brew install protobuf
 ```
 
 **Installing Node JS and yarn**
