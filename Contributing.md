@@ -438,14 +438,6 @@ make tstypecheck
 
 ## Troubleshooting
 
-- On Mac OS Mojave, pyenv fails to install python versions with "zlib not available"
-
-  ```bash
-  xcode-select --install
-  sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
-  ```
-
-  - (See https://github.com/pyenv/pyenv/issues/1219 for more info)
 
 - Test test_streamlit_version fails, for example:
 
