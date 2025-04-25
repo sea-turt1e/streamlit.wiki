@@ -1,4 +1,4 @@
-Streamlit uses code autoformatters on presubmit. So most of the style-related work is automatically done for you. For everything else, there's this page.
+Streamlit uses code autoformatters on pre-commit. Most of the style-related work is automatically done for you. For everything else, there's this page.
 
 ## Every language
 
