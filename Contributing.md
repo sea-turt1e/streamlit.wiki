@@ -512,8 +512,6 @@ $ make pytest
 
 ## Introducing dependencies
 
-We aim to only introduce dependencies in this project that have reasonable restrictions and comply with various laws. Code licensed outside of BSD and MIT must be approved by @jroes (who will subsequently get legal guidance).
-
-Contributions that modify Python dependencies are tested on all supported Python versions. For details, see: [CI Environment](https://github.com/streamlit/streamlit/wiki/CI-Environment)
+We aim to only introduce dependencies in this project that have reasonable restrictions and comply with various laws.
 
 ![Views](https://api.views-badge.org/badge/st-wiki-contributing)
