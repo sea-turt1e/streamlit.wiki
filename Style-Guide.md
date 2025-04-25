@@ -3,8 +3,7 @@ Streamlit uses code autoformatters on presubmit. So most of the style-related wo
 ## Every language
 
 - **Write tests!** It is very rare that any contribution will be accepted without tests.
-- **After tests, the most important thing is _readability_!** This means:
-  - Name functions and variables in such a way that you don't need comments to explain the code. 
+- **After tests, the most important thing is _readability_!** Name functions and variables in such a way that you don't need comments to explain the code. 
 - **Avoid inheritance (prefer composition)**
 - **Avoid methods (prefer non-class functions, or static).**
 - **Ask before introducing new dependencies!**
