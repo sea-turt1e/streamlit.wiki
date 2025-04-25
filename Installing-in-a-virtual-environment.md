@@ -2,7 +2,7 @@
 
 Streamlit's officially-supported environment manager on Mac and Linux is pip. See instructions on how to install and use it below.
 
-## Install Pipenv
+## Install Pip
 
 
 On a Mac, that's:
