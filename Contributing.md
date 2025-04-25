@@ -48,7 +48,7 @@ After following the instructions linked above to install `nvm`, use the followin
 nvm install node
 ```
 
-**Note:** Node has added Corepack which is a manager of package managers 😱. It supports yarn! You can enable it by running the following:
+**Note:** Node has added Corepack which is a manager of package managers 🥳. It supports yarn! You can enable it by running the following:
 
 ```bash
 corepack enable
