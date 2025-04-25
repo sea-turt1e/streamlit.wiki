@@ -52,11 +52,7 @@ nvm install node
 
 ```bash
 corepack enable
-# Install the expected version of yarn as defined in our package.json
-cd frontend
-corepack install
 ```
-
 
 You may need to `brew install corepack` depending on how you installed node.
 
