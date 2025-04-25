@@ -223,7 +223,13 @@ What `all-devel` does behind the scenes:
 
 ### 2. Start the dev server
 
-The easiest way to start the dev server from the terminal, is to run `make frontend-dev`. This command will do the following:
+The easiest way to start the dev server from the terminal, is to run:
+
+```bash
+make frontend-dev
+```
+
+This command will do the following:
 
 1. Build Frontend Dependencies
 2. Run `yarn dev` in the frontend which concurrently runs `yarn buildWatch` in dependent directories and `yarn start` in `@streamlit/app`.
