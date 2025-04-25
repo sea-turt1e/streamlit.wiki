@@ -5,21 +5,7 @@ Streamlit uses code autoformatters on presubmit. So most of the style-related wo
 ### Highest priority
 - **Write tests!** It is very rare that any contribution will be accepted without tests.
 - **After tests, the most important thing is _readability_!** This means:
-  - Name functions and variables in such a way that you don't need comments to explain the code. Example:
-    ```typescript
-    # Bad:
-    // If going back to 0, set transition to none.
-    // If the time between the previous update and this one was < 50ms, set transition to none.
-    const status =
-      value < this.lastValue || time - this.lastTime < 50 ? "reset" : "animate"
-
-    # Good:
-    const isMovingBackwards = value < this.lastValue
-    const isMovingSuperFast = time - this.lastTime < FAST_UPDATE_MS
-    const className = isMovingBackwards || isMovingSuperFast ?
-        "without-transition" : "with-transition"
-    ```
-  - When a function or `if`/`for`/`while`/`try`/`etc` block is getting large, factor out parts of the code into sub-functions with nice names. 
+  - Name functions and variables in such a way that you don't need comments to explain the code. 
 - **Avoid inheritance (prefer composition)**
 - **Avoid methods (prefer non-class functions, or static).** Only use methods if `this` or `self` is needed. And even then, if all you need is to read a couple of values from `this`, prefer passing them as parameters to a non-class function: `foo(this.value1, this.value2)`. This makes it clear that `foo()` does not mutate `this`.
 - **Ask before introducing new dependencies!**
@@ -78,11 +64,7 @@ This means you should always have logs, warnings, errors, and notices end up in
 
 * We use the [AirBNB style](https://github.com/airbnb/javascript) for JavaScript and TypeScript.
 
-* **Before adding a new JS dependency, check its license!**
-  - Some licenses that are compatible with ours are: Apache, MIT, BSD, public domain, unlicense, and Creative Commons *without share-alike!*.
-  - Incompatible licenses: GPL, AGPL, Creative Commons with share-alike
-
-* After adding a new JS dependency, rerun `make notices` to rebuild the NOTICES file.
+* Before adding a new JS dependency, check that the license is compatible with Apache 2.0.
 
 ## Styling Components - CSS-in-JS
 
