@@ -441,16 +441,6 @@ make tstypecheck
 
   - (See https://github.com/pyenv/pyenv/issues/1219 for more info)
 
-- Unable to run unittests (pytest not installed)
-
-  Ensure the Pipfile's dev packages are installed
-
-  ```bash
-  cd lib
-  source ./venv/bin/activate
-  make python-init-dev-only
-  ```
-
 - Test test_streamlit_version fails, for example:
 
 ```python
@@ -465,35 +455,7 @@ def test_streamlit_version(self):
 ```
 To fix this make sure you have setup your Python's venv environments correctly, upgrade your dependencies or recreate your environment and repeat setup. 
 
-You might have double environments which mismatch for example by accident you could have created venv Python environment inside `streamlit` repository and second one inside `streamlit/lib`. Remove them
-
-```bash
-# cd into streamlit repository main catalogue
-$ cd streamlit
-
-# You might need to update your branch, for example: develop
-$ git pull origin develop
-
-# remove Python's environment in streamlit repository main directory
-$ rm -rf venv 
-
-$ cd lib
-
-# remove Python's environment in streamlit lib directory
-$ rm -rf venv
-
-# repeat steps related to Python's environment from the start of Contributing tutorial
-$ python3.8 -m venv
-$ sources ./venv/bin/activate
-
-# cd into streamlit repository main directory
-$ cd ..
-
-$ make all-devel
-
-# Now you should be good to go again, check it out with:
-$ make pytest
-```
+You might have double environments which mismatch for example by accident you could have created venv Python environment inside `streamlit` repository and second one inside `streamlit/lib`. Remove them.
 
 ## Introducing dependencies
 
