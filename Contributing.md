@@ -64,33 +64,22 @@ If you are running a MacOS computer running on the new chipsets (e.g. M1), you m
 
 ```bash
 # Install some essentials
-$ apt-get install -y sudo curl git unzip
+$ sudo apt-get update
+$ sudo apt-get install -y sudo make build-essential curl git rsync unzip protobuf-compiler
 
-# Set up the Yarn repo
-## If `node -v` shows a version < 16.10
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
+# Set frontend dependencies:
+$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
 $ source ~/.bashrc
 $ nvm install node
-## After you have cloned streamlit (see next sections), you have to run
-cd frontend/
-## Install yarn
 $ corepack enable
-$ corepack install
 
-$ sudo apt-get update
+# Install uv for Python
+$ curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# Install Pyenv for testing multiple Python versions
-$ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev \
-libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev \
-xz-utils tk-dev libffi-dev liblzma-dev python3-openssl mysql-client libmysqlclient-dev unixodbc-dev
-$ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
-
-# Install some other deps
-$ sudo apt install -y graphviz python3-distutils pre-commit
-
-# Install pip, Protobuf, npm
-$ sudo apt install -y python3-pip protobuf-compiler
-
+# Install virtual environment in lib:
+$ cd lib/
+$ uv venv --python 3.12
+$ source .venv/bin/activate
 ```
 
 #### Windows
