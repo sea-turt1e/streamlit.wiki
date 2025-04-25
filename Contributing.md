@@ -34,7 +34,7 @@ $ xcode-select --install
 # Install Homebrew
 $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-# Install the Protobuf compiler, graphviz, database, and virtual environment
+# Install the Protobuf compiler
 $ brew install protobuf
 ```
 
