@@ -144,7 +144,8 @@ The easiest way to start the dev server from the terminal, is to run:
 make frontend-dev
 ```
 
-This command will do the following:
+<details>
+<summary>This command will do the following:</summary>
 
 1. Build Frontend Dependencies
 2. Run `yarn dev` in the frontend which concurrently runs `yarn buildWatch` in dependent directories and `yarn start` in `@streamlit/app`.
@@ -157,6 +158,8 @@ $ yarn start
 ```
 
 You will then need to `make frontend-dependencies` if you make any changes to a dependency.
+
+</details>
 
 > [!Note]  
 > This server listens on port `3000` rather than `8501` (i.e. Streamlit's production port). Normally you don't have to worry about this, but it may matter when you're developing certain features.
