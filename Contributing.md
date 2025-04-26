@@ -175,7 +175,7 @@ $ streamlit hello
 $ streamlit hello --server.enableXsrfProtection=false
 ```
 
-### 5. What to do when you modify some code
+### 4. What to do when you modify some code
 
 #### When you modify JS, or CSS code...
 
@@ -200,7 +200,7 @@ $ make protobuf
 make init
 ```
 
-### 6. Running tests
+### 5. Running tests
 
 You should always write unit tests and end-to-end tests! This true for new features, but also for bugs; this way when you fix a bug you can be sure it will not show up again. So bug-fixing is actually a great way to increase our test coverage where it actually matters.
 
@@ -249,7 +249,7 @@ NOTE: Making changes to a react component may cause unit snapshot tests (which a
 
 You can find information about our e2e testing setup [here](https://github.com/streamlit/streamlit/wiki/Running-e2e-tests-and-updating-snapshots).
 
-### 7. Formatting, linting, and type-checking
+### 6. Formatting, linting, and type-checking
 
 We've set up various formatting, linting, and type-checking rules that our Continuous Integration checks to maintain code quality and consistency. Before merging a Pull Request, all formatting and linting rules must be satisfied and passed successfully.
 
