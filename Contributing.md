@@ -85,7 +85,7 @@ Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing 
 
 ### 2. Grab the code
 
-(You probably already know how to do this, but just in case...)
+_(You probably already know how to do this, but just in case...)_
 
 First fork [the repo](https://github.com/streamlit/streamlit) via the UI on Github and then do the following:
 
