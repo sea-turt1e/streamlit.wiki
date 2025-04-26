@@ -145,7 +145,7 @@ make frontend-dev
 ```
 
 <details>
-<summary>This command will do the following:</summary>
+<summary>This command will do the following (click to expand)</summary>
 
 1. Build Frontend Dependencies
 2. Run `yarn dev` in the frontend which concurrently runs `yarn buildWatch` in dependent directories and `yarn start` in `@streamlit/app`.
