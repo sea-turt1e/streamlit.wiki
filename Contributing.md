@@ -90,12 +90,12 @@ _(You probably already know how to do this, but just in case...)_
 First fork [the repo](https://github.com/streamlit/streamlit) via the UI on Github and then do the following:
 
 ```bash
-$ git clone https://github.com/${YOUR_NAME}/streamlit.git
-$ cd streamlit
-$ git remote add remote https://github.com/streamlit/streamlit.git
-$ git checkout develop
-$ git submodule update --init
-$ git checkout -b ${BRANCH_NAME}
+git clone https://github.com/${YOUR_NAME}/streamlit.git
+cd streamlit
+git remote add remote https://github.com/streamlit/streamlit.git
+git checkout develop
+git submodule update --init
+git checkout -b ${BRANCH_NAME}
 ```
 
 ### 3. Create a new Python environment
@@ -103,14 +103,14 @@ $ git checkout -b ${BRANCH_NAME}
 Create a virtual environment for Streamlit using your favorite tool (`virtualenv`, `pipenv`, etc) and activate it. Here's how we do it with [`venv`](https://docs.python.org/3/library/venv.html):
 
 ```bash
-$ cd lib
-$ python -m venv venv
+cd lib
+python -m venv venv
 ```
 
 Note that, with `venv` this process should be done from any directory, but it is recommended to do it from the `lib/` directory to keep all python files in one directory.
 
 ```bash
-$ source ./venv/bin/activate
+source ./venv/bin/activate
 ```
 
 ## How to develop Streamlit
@@ -146,8 +146,8 @@ make frontend-dev
 You can also just build the frontend dependencies using `make frontend-dependencies` and run:
 
 ```bash
-$ cd frontend
-$ yarn start
+cd frontend
+yarn start
 ```
 
 You will then need to `make frontend-dependencies` if you make any changes to a dependency.
@@ -191,7 +191,7 @@ If you ever modify our protobufs, you'll need to run the command below to compil
 the protos into libraries that can be used in Python and JS:
 
 ```bash
-$ make protobuf
+make protobuf
 ```
 
 #### When Javascript or Python dependencies change...
