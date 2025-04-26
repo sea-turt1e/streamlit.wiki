@@ -158,9 +158,8 @@ $ yarn start
 
 You will then need to `make frontend-dependencies` if you make any changes to a dependency.
 
-Note that this server listens on port `3000` rather than `8501` (i.e. Streamlit's
-production port). Normally you don't have to worry about this, but it may
-matter when you're developing certain features.
+> [!Note]  
+> This server listens on port `3000` rather than `8501` (i.e. Streamlit's production port). Normally you don't have to worry about this, but it may matter when you're developing certain features.
 
 ### 3. Run Streamlit
 
