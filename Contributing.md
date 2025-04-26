@@ -367,36 +367,6 @@ For type-checking, run:
 make mypy
 ```
 
-#### VS-Code Settings
-
-For development in VS Code, we recommend installing the [ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) and [mypy](https://marketplace.visualstudio.com/items?itemName=ms-python.mypy-type-checker) extensions with the following configuration (in the `settings.json`):
-
-```json
-{
-    "[python]": {
-        "editor.defaultFormatter": "charliermarsh.ruff",
-        "editor.codeActionsOnSave": {
-            "source.fixAll.ruff": "explicit",
-            "source.organizeImports.ruff": "explicit"
-        },
-        "editor.formatOnSave": true,
-        "editor.formatOnPaste": true,
-        "editor.formatOnType": true,
-    },
-    "ruff.organizeImports": true,
-    "ruff.lint.extendSelect": ["E501"],
-    "ruff.fixAll": true,
-    "mypy-type-checker.importStrategy": "fromEnvironment",
-    "python.analysis.exclude": ["lib/build"],
-    "python.analysis.include": ["lib/**/*", "scripts/**/*", "e2e_playwright/**/*"],
-    "python.analysis.extraPaths": ["./lib"],
-    "python.testing.pytestEnabled": true,
-    "files.trimTrailingWhitespace": true,
-    "editor.codeActionsOnSave": {"source.fixAll": "always"},
-    "search.exclude": {"lib/build/**": true},
-}
-```
-
 ### Javascript / Typescript
 
 For Javascript/Typescript, we utilize Prettier and ESLint.
@@ -425,6 +395,11 @@ For type-checking, run:
 ```bash
 make tstypecheck
 ```
+
+### VS-Code Setup
+
+For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings listed in [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
+
 
 ## Troubleshooting
 
