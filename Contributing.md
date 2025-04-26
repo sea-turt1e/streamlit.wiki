@@ -383,7 +383,7 @@ For development in VS Code, we recommend installing the extensions listed in [`.
 ## Troubleshooting
 
 
-- Test `test_streamlit_version` fails, for example:
+### Test `test_streamlit_version` fails:
 
 ```python
 def test_streamlit_version(self):
