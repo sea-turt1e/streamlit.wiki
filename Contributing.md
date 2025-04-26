@@ -123,12 +123,6 @@ The basic developer workflow is that you run a React development server on port 
 make all-devel
 ```
 
-Alternatively, if you're not planning on running all our tests locally, you can avoid installing a million test-only dependencies by calling this instead:
-
-```bash
-make mini-devel
-```
-
 ### 2. Start the dev server
 
 The easiest way to start the dev server from the terminal, is to run:
