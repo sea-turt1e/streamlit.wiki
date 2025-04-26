@@ -20,7 +20,7 @@ This helps make sure:
 
 ## Style Guide
 
-Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io) and [Ruff](https://github.com/astral-sh/ruff) to autoformat code on presubmit, but some things go beyond what auto-formatters and linters can do. So please take a look!
+Check out [Streamlit's style guide](https://github.com/streamlit/streamlit/wiki/Style-Guide). We use [Prettier](https://prettier.io), [Ruff](https://github.com/astral-sh/ruff) and [ESLint](https://eslint.org/) to format and lint code, but some things go beyond what auto-formatters and linters can do. So please take a look!
 
 ## How to build Streamlit
 
