@@ -398,13 +398,13 @@ make tstypecheck
 
 ### VS-Code / Cursor Setup
 
-For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings shown in [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
+For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings from [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
 
 
 ## Troubleshooting
 
 
-- Test test_streamlit_version fails, for example:
+- Test `test_streamlit_version` fails, for example:
 
 ```python
 def test_streamlit_version(self):
