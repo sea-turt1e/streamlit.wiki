@@ -155,41 +155,6 @@ Alternatively, if you're not planning on running all our tests locally, you can 
 $ make mini-devel   # Alternative to "all-devel"
 ```
 
-> [!IMPORTANT]
-> If the `protoc` command fails and there is a version mismatch reported, try to install the correct version.
-> - Go to [Protobuf releases](https://github.com/protocolbuffers/protobuf/releases)
-> - Choose the [Protobuf tag](https://github.com/protocolbuffers/protobuf/tags) which matches Python's environment Protobuf version, for example [3.20.0](https://github.com/protocolbuffers/protobuf/releases/tag/> v3.20.0). Call `pip show protobuf` or equivalent to find this out.
-> - Download zip containing protoc for your system, example: [protoc-3.20.0-osx-x86_64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip)
->
-> <details>
-> <summary>Example for macOS</summary>
->
-> ```bash
-> curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip
-> sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local bin/protoc
-> sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local 'include/*'
-> # Print out your System's Protoc version
-> protoc --version
-> ```
-> </details>
->
-> <details>
-> <summary>Example for Linux (ARM)</summary>
->
-> ```bash
-> curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-linux-aarch_64.zip
-> sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local bin/protoc
-> sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local 'include/*'
->
-> # (optional) remove old version
-> rm /usr/bin/protoc
-> ln -s /usr/local/bin/protoc /usr/bin/protoc
->
-> # Print out your System's Protoc version
-> protoc --version
-> ```
-> </details>
-
 ### 2. Start the dev server
 
 The easiest way to start the dev server from the terminal, is to run:
@@ -383,7 +348,7 @@ For development in VS Code, we recommend installing the extensions listed in [`.
 ## Troubleshooting
 
 
-### Test `test_streamlit_version` fails:
+#### Test `test_streamlit_version` fails
 
 ```python
 def test_streamlit_version(self):
@@ -398,6 +363,43 @@ def test_streamlit_version(self):
 To fix this make sure you have setup your Python's venv environments correctly, upgrade your dependencies or recreate your environment and repeat setup. 
 
 You might have double environments which mismatch for example by accident you could have created venv Python environment inside `streamlit` repository and second one inside `streamlit/lib`. Remove them.
+
+
+#### `protoc` command fails because of version mismatch
+
+If the `protoc` command fails and there is a version mismatch reported, try to install the correct version.
+- Go to [Protobuf releases](https://github.com/protocolbuffers/protobuf/releases)
+- Choose the [Protobuf tag](https://github.com/protocolbuffers/protobuf/tags) which matches Python's environment Protobuf version, for example [3.20.0](https://github.com/protocolbuffers/protobuf/releases/tag/> v3.20.0). Call `pip show protobuf` or equivalent to find this out.
+- Download zip containing protoc for your system, example: [protoc-3.20.0-osx-x86_64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip)
+
+<details>
+<summary>Example for macOS</summary>
+
+```bash
+curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-osx-x86_64.zip
+sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local bin/protoc
+sudo unzip -o protoc-3.20.0-osx-x86_64.zip -d /usr/local 'include/*'
+# Print out your System's Protoc version
+protoc --version
+```
+</details>
+
+<details>
+<summary>Example for Linux (ARM)</summary>
+
+```bash
+curl -OL https://github.com/protocolbuffers/protobuf/releases/download/v3.20.0/protoc-3.20.0-linux-aarch_64.zip
+sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local bin/protoc
+sudo unzip -o protoc-3.20.0-linux-aarch_64.zip -d /usr/local 'include/*'
+
+# (optional) remove old version
+rm /usr/bin/protoc
+ln -s /usr/local/bin/protoc /usr/bin/protoc
+
+# Print out your System's Protoc version
+protoc --version
+```
+</details>
 
 ## Introducing dependencies
 
