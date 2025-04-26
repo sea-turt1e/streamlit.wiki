@@ -143,8 +143,6 @@ If you want to build Streamlit as a conda package on your local machine (needing
 
 The basic developer workflow is that you run a React development server on port 3000 in one terminal and run Streamlit CLI commands in another terminal.
 
-So that's:
-
 ### 1. One-time setup
 
 ```bash
