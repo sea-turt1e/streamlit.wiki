@@ -127,13 +127,13 @@ The basic developer workflow is that you run a React development server on port 
 ### 1. One-time setup
 
 ```bash
-$ make all-devel
+make all-devel
 ```
 
 Alternatively, if you're not planning on running all our tests locally, you can avoid installing a million test-only dependencies by calling this instead:
 
 ```bash
-$ make mini-devel   # Alternative to "all-devel"
+make mini-devel
 ```
 
 ### 2. Start the dev server
