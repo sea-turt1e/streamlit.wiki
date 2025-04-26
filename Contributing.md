@@ -113,13 +113,6 @@ Note that, with `venv` this process should be done from any directory, but it is
 $ source ./venv/bin/activate
 ```
 
-### 4. (Optional) Install conda and conda-build
-
-If you want to build Streamlit as a conda package on your local machine (needing to do this should be rare), you'll need to install a few extra dependencies so that the `make conda-package` target works.
-
-1. First, install `conda` using your favorite package manager or by following [these instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Both `anaconda` and `miniconda` will work.
-2. Then, run `conda install conda-build`.
-
 ## How to develop Streamlit
 
 The basic developer workflow is that you run a React development server on port 3000 in one terminal and run Streamlit CLI commands in another terminal.
@@ -401,6 +394,13 @@ ln -s /usr/local/bin/protoc /usr/bin/protoc
 protoc --version
 ```
 </details>
+
+#### Installing conda and conda-build
+
+If you want to build Streamlit as a conda package on your local machine (needing to do this should be rare), you'll need to install a few extra dependencies so that the `make conda-package` target works.
+
+1. First, install `conda` using your favorite package manager or by following [these instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html). Both `anaconda` and `miniconda` will work.
+2. Then, run `conda install conda-build`.
 
 ## Introducing dependencies
 
