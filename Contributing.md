@@ -396,9 +396,9 @@ For type-checking, run:
 make tstypecheck
 ```
 
-### VS-Code Setup
+### VS-Code / Cursor Setup
 
-For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings listed in [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
+For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings shown in [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
 
 
 ## Troubleshooting
