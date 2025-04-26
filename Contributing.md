@@ -57,10 +57,6 @@ corepack enable
 
 You may need to `brew install corepack` depending on how you installed node.
 
-**ARM based Macs**
-
-If you are running a MacOS computer running on the new chipsets (e.g. M1), you may hit some trouble installing pyodbc This can be solved by installing `unixodbc` and setting some flags. See [this comment](https://github.com/mkleehammer/pyodbc/issues/846#issuecomment-816166371) for help. We found that it just needs to be set once. Be sure to make sure you have the correct version of unixodbc in the commands.
-
 #### Ubuntu
 
 ```bash
