@@ -351,13 +351,13 @@ But you can run pre-commit hooks manually as needed.
 
 ```python
 def test_streamlit_version(self):
-        """Test streamlit.__version__."""
-        self.assertEqual(__version__, get_version())
-        AssertionError: '1.11.0' != '1.11.1'
-        - 1.11.0
-        ?      ^
-        + 1.11.1
-        ?      ^
+    """Test streamlit.__version__."""
+    self.assertEqual(__version__, get_version())
+     AssertionError: '1.11.0' != '1.11.1'
+      - 1.11.0
+      ?      ^
+      + 1.11.1
+      ?      ^
 ```
 To fix this make sure you have setup your Python's venv environments correctly, upgrade your dependencies or recreate your environment and repeat setup. 
 
