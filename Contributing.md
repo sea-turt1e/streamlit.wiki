@@ -83,25 +83,6 @@ $ source .venv/bin/activate
 
 Streamlit's development setup is pretty Mac- and Linux-centric. If you're doing Streamlit development on Windows, we suggest using our [devcontainer](https://github.com/streamlit/streamlit/tree/develop/.devcontainer) via Github Codespaces or locally via VS Code. Alternatively, you can also spin up a Linux VM (e.g. via [VirtualBox](https://www.virtualbox.org/), which is free); or your own Linux Docker image; or using Microsoft's WSL ("Windows Subsystem for Linux").
 
-#### Pre-commit hooks
-
-When Streamlit's pre-commit detects that one of the linters has failed,
-it automatically lints the files and does not allow the commit to pass. 
-Please review the changes after lint has failed and commit them again,
-the second commit should pass,
-because the files were linted after trying to do the first commit.
-
-But you can run pre-commit hooks manually as needed.
-
-* Run all checks on your staged files by using:
-  ```shell
-  pre-commit run
-  ```
-* Run all checks on all files by using:
-  ```shell
-  pre-commit run --all-files
-  ```
-
 ### 2. Grab the code
 
 (You probably already know how to do this, but just in case...)
@@ -344,6 +325,24 @@ make tstypecheck
 
 For development in VS Code, we recommend installing the extensions listed in [`.vscode/extensions.json`](https://github.com/streamlit/streamlit/blob/develop/.vscode/extensions.json) and for an optimized configuration you can use the VS-Code settings from [`.devcontainer/devcontainer.json`](https://github.com/streamlit/streamlit/blob/develop/.devcontainer/devcontainer.json).
 
+### Pre-commit hooks
+
+When Streamlit's pre-commit detects that one of the linters has failed,
+it automatically lints the files and does not allow the commit to pass. 
+Please review the changes after lint has failed and commit them again,
+the second commit should pass,
+because the files were linted after trying to do the first commit.
+
+But you can run pre-commit hooks manually as needed.
+
+* Run all checks on your staged files by using:
+  ```shell
+  pre-commit run
+  ```
+* Run all checks on all files by using:
+  ```shell
+  pre-commit run --all-files
+  ```
 
 ## Troubleshooting
 
