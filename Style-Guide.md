@@ -7,14 +7,12 @@ Streamlit uses code auto-formatters and linters on pre-commit. Most of the style
 - **Avoid inheritance (prefer composition)**
 - **Avoid methods (prefer non-class functions, or static).**
 - **Ask before introducing new dependencies!**
-- **Consider splitting it up your pull request.** Sometimes our pull requests get really big. We recommend pull requests to be a maximum of [250 lines of code changed](https://opensource.com/article/18/6/anatomy-perfect-pull-request).
+- **Consider splitting up your pull request.** Sometimes our pull requests get really big. We recommend pull requests to be a maximum of [250 lines of code changed](https://opensource.com/article/18/6/anatomy-perfect-pull-request).
 
 ## Python
 
 We use [PEP8 style](https://pep8.org) for Python code, with a few adjustments:
 
-* Never use `assert` to check for user errors (e.g. checking for inputs to a function) since they are skipped when Python optimizations are used. Use `if` plus `raise` instead.
-  - It's OK to use `assert` to check for Streamlit-internal code, though.
 * Inside a module, anything that is declared at the root level MUST be prefixed with a `_` if it's only used inside that module. (That is, anything private must start with `_`)
 
 ### Imports
@@ -63,6 +61,6 @@ This means you should always have logs, warnings, errors, and notices end up in
 
 ## Assets
 
-* If you need to add image assets, fonts, etc, first check with Streamlit developers so we can look at the license. If all is good, you'll still need to add a line to the `notices` rule in our `Makefile`, and rerun `make notices`.
+If you need to add image assets, fonts, etc, first check with Streamlit developers so we can look at the license. If all is good, you'll still need to add a line to the `notices` rule in our `Makefile`, and rerun `make notices`.
 
 ![Views](https://api.views-badge.org/badge/st-wiki-styleguide)
