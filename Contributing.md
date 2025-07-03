@@ -120,7 +120,7 @@ The basic developer workflow is that you run a React development server on port 
 ### 1. One-time setup
 
 ```bash
-make all-devel
+make all-dev
 ```
 
 ### 2. Start the dev server
@@ -130,23 +130,6 @@ The easiest way to start the dev server from the terminal, is to run:
 ```bash
 make frontend-dev
 ```
-
-<details>
-<summary>This command will do the following (click to expand)</summary>
-
-1. Build Frontend Dependencies
-2. Run `yarn dev` in the frontend which concurrently runs `yarn buildWatch` in dependent directories and `yarn start` in `@streamlit/app`.
-
-You can also just build the frontend dependencies using `make frontend-dependencies` and run:
-
-```bash
-cd frontend
-yarn start
-```
-
-You will then need to `make frontend-dependencies` if you make any changes to a dependency.
-
-</details>
 
 > [!Note]  
 > This server listens on port `3000` rather than `8501` (i.e. Streamlit's production port). Normally you don't have to worry about this, but it may matter when you're developing certain features.
@@ -200,7 +183,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
 - Run all with:
 
   ```bash
-  make pytest
+  make python-tests
   ```
 
 - Run a specific test file with:
@@ -225,7 +208,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
 - Run all with:
 
   ```bash
-  make jstest
+  make frontend-tests
   ```
 
 - Run specific tests:
@@ -234,7 +217,7 @@ You should always write unit tests and end-to-end tests! This true for new featu
   yarn workspace @streamlit/lib test src/path/to/test_file.test.ts
   ```
 
-NOTE: Making changes to a react component may cause unit snapshot tests (which are designed to catch unintended changes to jsx/tsx components) to fail. Once you've double-checked that all of the changes in the failing snapshot test are expected, you can follow the prompts that appear after running `make jstest` to update the snapshots, check them into source control, and include them in your PR.
+NOTE: Making changes to a react component may cause unit snapshot tests (which are designed to catch unintended changes to jsx/tsx components) to fail. Once you've double-checked that all of the changes in the failing snapshot test are expected, you can follow the prompts that appear after running `make frontend-tests` to update the snapshots, check them into source control, and include them in your PR.
 
 #### End-to-end tests
 
@@ -253,7 +236,7 @@ For Python, we use [ruff](https://github.com/astral-sh/ruff) for formatting & li
 To format all Python code & sort the imports, run the following command:
 
 ```bash
-make pyformat
+make python-format
 
 ```
 
@@ -264,7 +247,7 @@ Alternatively, you can use the `ruff format` command directly.
 To run the linter, use the command below:
 
 ```bash
-make pylint
+make python-lint
 
 ```
 
@@ -275,7 +258,7 @@ Alternatively, you can use the `ruff check` command directly.
 For type-checking, run:
 
 ```bash
-make mypy
+make python-types
 ```
 
 ### Javascript / Typescript
@@ -287,7 +270,7 @@ For Javascript/Typescript, we utilize Prettier and ESLint.
 To format your code, run this command:
 
 ```bash
-make jsformat
+make frontend-format
 
 ```
 
@@ -296,7 +279,7 @@ make jsformat
 To initiate the linting process, use this command:
 
 ```bash
-make jslint
+make frontend-lint
 ```
 
 #### Type-checking
@@ -304,7 +287,7 @@ make jslint
 For type-checking, run:
 
 ```bash
-make tstypecheck
+make frontend-types
 ```
 
 ### VS-Code / Cursor Setup
