@@ -85,6 +85,14 @@ The following pytest **fixtures** are available within `conftest.py`:
 2. Use [**`get_by_test_id`**](https://playwright.dev/python/docs/api/class-page#page-get-by-test-id) to locate elements wherever possible. Use `.locator` only for aspects that are not accessible via a test-id!
 3. Don't use `assert`! But `expect` doesn't work with my case? Use the `wait_until` utility method instead.
 
+## Common ways to reduce flakiness
+
+Adding additional `except(element).to_X` checks often reduces flakiness. Espcially before running any interaction on the element. Sometimes, increasing and adding timeouts can also help to reduce flakiness but its more of an anti-pattern that hides flakiness instead of actually fully solving it. 
+
+If there isn't an obvious fix for the flakiness and the flakiness does not indicate a reproducible bug, you can use:
+- `pytest.mark.skip_browser`: This is a good option if the flakiness is only specific to a single browser.
+- `pytest.mark.flaky(reruns=3)`: This significantly reduces the potential for the test causing a CI failure. 
+
 ## Other Tips & Tricks
 
 - If a test isn't compatible with a specific browser, you can use the `@pytest.mark.skip_browser("firefox")` decorator to skip it.
