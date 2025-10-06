@@ -123,7 +123,13 @@ The basic developer workflow is that you run a React development server on port 
 make all-dev
 ```
 
-### 2. Start the dev server
+### 2. Build the frontend
+
+```bash
+make frontend
+```
+
+### 3. Start the dev server
 
 The easiest way to start the dev server from the terminal, is to run:
 
